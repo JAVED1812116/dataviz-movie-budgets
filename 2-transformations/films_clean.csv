@@ -1,0 +1,558 @@
+film,title,year,budget_usd,box_office_any_usd,box_office_worldwide_usd,genres,follows_another_film,return_ratio,check_manually
+http://www.wikidata.org/entity/Q172271,Maleficent,2014,180000000,758410378.0,758410378,drama film|action film|fantasy film|adventure film|dark fantasy|romance film|teen film|family film|romantic drama|cinematic fairy tale,0,4.2133909888888885,False
+http://www.wikidata.org/entity/Q174371,127 Hours,2010,18000000,60000000.0,60000000,drama film|independent film|docudrama|biographical film|survival film,0,3.3333333333333335,False
+http://www.wikidata.org/entity/Q180214,Black Swan,2010,13000000,329398046.0,329398046,drama film|horror film|psychological horror fiction|thriller film|LGBTQ-related film|magic realist film|psychological thriller film,0,25.338311230769232,False
+http://www.wikidata.org/entity/Q182212,Spider-Man 3,2007,258000000,890871626.0,890871626,drama film|action film|science fiction film|superhero film|thriller film,1,3.4529907984496124,False
+http://www.wikidata.org/entity/Q86791,A Christmas Carol,2009,200000000,325300000.0,325300000,drama film|fantasy film|animated film|comedy drama|ghost film|Christmas film,0,1.6265,False
+http://www.wikidata.org/entity/Q116928,The Twilight Saga: New Moon,2009,50000000,711020081.0,711020081,drama film|fantasy film|horror film|action film|romance film|teen film|vampire film|werewolf film,1,14.22040162,False
+http://www.wikidata.org/entity/Q126699,Gran Torino,2008,33000000,269958228.0,269958228,drama film|crime film|white savior film,0,8.180552363636364,False
+http://www.wikidata.org/entity/Q217010,The Twilight Saga: Eclipse,2010,68000000,698491347.0,698491347,drama film|fantasy film|teen film|romance film|vampire film|werewolf film,1,10.271931573529411,False
+http://www.wikidata.org/entity/Q218172,Zodiac,2007,65000000,84785914.0,84785914,drama film|docudrama|mystery film|crime thriller film|police procedural film,0,1.3043986769230769,False
+http://www.wikidata.org/entity/Q220741,City of God,2002,3300000,30680793.0,30680793,drama film|crime film|coming-of-age film|hood film,0,9.29721,False
+http://www.wikidata.org/entity/Q179503,Ice Age: Dawn of the Dinosaurs,2009,90000000,886686817.0,886686817,comedy film|fantasy film|adventure film|teen film|family film|flashback film,1,9.852075744444445,False
+http://www.wikidata.org/entity/Q182153,Cars,2006,120000000,461991867.0,461991867,comedy film|buddy film|flashback film,0,3.849932225,False
+http://www.wikidata.org/entity/Q182254,The Simpsons Movie,2007,75000000,527071022.0,527071022,comedy film|action film|adventure film,0,7.027613626666667,False
+http://www.wikidata.org/entity/Q105624,The Bourne Identity,2002,60000000,214034224.0,214034224,action film|mystery film|thriller film|spy film|action thriller|political thriller film,0,3.567237066666667,False
+http://www.wikidata.org/entity/Q115760,Catwoman,2004,100000000,82102379.0,82102379,fantasy film|action film|superhero film|thriller film,0,0.82102379,False
+http://www.wikidata.org/entity/Q217008,Blade: Trinity,2004,65000000,131977904.0,131977904,fantasy film|horror film|action film|science fiction film|vampire film|neo-noir|thriller film,0,2.030429292307692,False
+http://www.wikidata.org/entity/Q218235,Charlie and the Chocolate Factory,2005,150000000,475000000.0,475000000,fantasy film|musical film|family film|black comedy film,0,3.1666666666666665,False
+http://www.wikidata.org/entity/Q185888,The Social Network,2010,40000000,224927749.0,224927749,drama film|biographical film|trial film,0,5.623193725,False
+http://www.wikidata.org/entity/Q190145,Spider-Man 2,2004,200000000,788976453.0,788976453,drama film|action film|science fiction film|superhero film|thriller film,1,3.944882265,False
+http://www.wikidata.org/entity/Q192022,Broken Embraces,2009,18000000,37473982.0,37473982,drama film|romance film|thriller film|LGBTQ-related film,0,2.0818878888888888,False
+http://www.wikidata.org/entity/Q192979,Clash of the Titans,2010,125000000,493200000.0,493200000,drama film|fantasy film|action film|sword-and-sandal film,1,3.9456,False
+http://www.wikidata.org/entity/Q194726,From Up on Poppy Hill,2011,22000000,61487846.0,61487846,drama film|romance film|coming-of-age film,0,2.794902090909091,False
+http://www.wikidata.org/entity/Q221102,28 Weeks Later,2007,15000000,65048678.0,65048678,horror film|science fiction film|post-apocalyptic film|zombie film,1,4.336578533333333,False
+http://www.wikidata.org/entity/Q190910,Ice Age: The Meltdown,2006,80000000,667036530.0,667036530,fantasy film|comedy film|adventure film|children's film|family film|flashback film,1,8.337956625,False
+http://www.wikidata.org/entity/Q171711,Star Trek Into Darkness,2013,190000000,467381584.0,467381584,action film|science fiction film|adventure film|science fiction action film,1,2.4599030736842105,False
+http://www.wikidata.org/entity/Q181069,Star Wars: Episode II – Attack of the Clones,2002,115000000,653779970.0,653779970,action film|fantasy film|science fiction film|adventure film|space opera|epic film,1,5.685043217391304,False
+http://www.wikidata.org/entity/Q181540,Quantum of Solace,2008,200000000,589580482.0,589580482,action film|adventure film|spy film,1,2.94790241,False
+http://www.wikidata.org/entity/Q185776,Big Fat Liar,2002,15000000,52970014.0,52970014,comedy film,0,3.5313342666666667,False
+http://www.wikidata.org/entity/Q188439,Tangled,2010,260000000,591794936.0,591794936,comedy film|musical film|cinematic fairy tale|coming-of-age film,0,2.2761343692307694,False
+http://www.wikidata.org/entity/Q73279,Evil Dead,2013,17000000,97542952.0,97542952,horror film|zombie film,0,5.737820705882353,False
+http://www.wikidata.org/entity/Q191100,Transformers: Revenge of the Fallen,2009,200000000,836303693.0,836303693,action film|science fiction film,1,4.181518465,False
+http://www.wikidata.org/entity/Q184605,2012,2009,280000000,791217826.0,791217826,science fiction film|disaster film,0,2.82577795,False
+http://www.wikidata.org/entity/Q1143310,Uptown Girls,2003,30000000,44617342.0,44617342,drama film|comedy film|female buddy film,0,1.4872447333333334,False
+http://www.wikidata.org/entity/Q222023,The Chronicles of Narnia: Prince Caspian,2008,225000000,419700000.0,419700000,fantasy film|action film|adventure film|family film,0,1.8653333333333333,False
+http://www.wikidata.org/entity/Q223359,Rio,2011,90000000,484634335.0,483895196,fantasy film|comedy film|adventure film|musical film|family film,0,5.376613288888889,False
+http://www.wikidata.org/entity/Q224130,Fantastic Four,2005,100000000,330600000.0,330600000,fantasy film|action film|science fiction film|superhero film,0,3.306,False
+http://www.wikidata.org/entity/Q226773,Wrath of the Titans,2012,150000000,305300000.0,305300000,fantasy film|action film|sword-and-sandal film,1,2.0353333333333334,False
+http://www.wikidata.org/entity/Q223163,The Emperor's New Groove,2000,100000000,169661687.0,169661687,comedy film|buddy film|musical film|flashback film,0,1.69661687,False
+http://www.wikidata.org/entity/Q162182,Watchmen,2009,130000000,185382813.0,185382813,drama film|action film|neo-noir|superhero film|vigilante film|alternate history film|dystopian film,0,1.4260216384615385,False
+http://www.wikidata.org/entity/Q165392,Gosford Park,2001,19800000,87754044.0,87754044,drama film|comedy film|crime film|mystery film,0,4.432022424242424,False
+http://www.wikidata.org/entity/Q496724,The Chaser,2008,2600000,36495748.0,36495748,action film|crime thriller film,0,14.036826153846153,False
+http://www.wikidata.org/entity/Q474082,The Chronicles of Narnia: The Voyage of the Dawn Treader,2010,155000000,415700000.0,415700000,fantasy film|action film,1,2.681935483870968,False
+http://www.wikidata.org/entity/Q476984,Stargate: The Ark of Truth,2008,7000000,11728654.0,11728654,fantasy film|adventure film|science fiction film,1,1.675522,False
+http://www.wikidata.org/entity/Q483780,Thirst,2009,5000000,13085023.0,13085023,fantasy film|drama film|horror film|erotic film|vampire film|romance film,0,2.6170046,False
+http://www.wikidata.org/entity/Q475693,Oldboy,2003,3000000,15194593.0,15194593,drama film|action film|mystery film|thriller film,0,5.064864333333333,False
+http://www.wikidata.org/entity/Q483761,Mother,2009,5000000,17203710.0,17203710,drama film|mystery film,0,3.440742,False
+http://www.wikidata.org/entity/Q1138620,Jackass Number Two,2006,11500000,84645164.0,84645164,comedy film|action film,1,7.360449043478261,False
+http://www.wikidata.org/entity/Q222867,2 Fast 2 Furious,2003,76000000,236350661.0,236350661,action film|crime film|thriller film,1,3.1098771184210525,False
+http://www.wikidata.org/entity/Q478748,The Holiday,2006,85000000,205100000.0,205100000,comedy film|romantic comedy|Christmas film,0,2.4129411764705884,False
+http://www.wikidata.org/entity/Q471746,The A-Team,2010,110000000,177238796.0,177238796,action film|adventure film|heist film|action comedy film|action thriller,0,1.6112617818181818,False
+http://www.wikidata.org/entity/Q471911,Tom-Yum-Goong,2005,5000000,27165581.0,27165581,action film|martial arts film|LGBTQ-related film,0,5.4331162,False
+http://www.wikidata.org/entity/Q476329,Dinosaur,2000,127500000,349800000.0,349800000,adventure film,0,2.743529411764706,False
+http://www.wikidata.org/entity/Q496752,Secret Sunshine,2007,3500000,11581469.0,11581469,drama film,0,3.308991142857143,False
+http://www.wikidata.org/entity/Q1137907,Sydney White,2007,16500000,13620075.0,13620075,romantic comedy|teen film,0,0.8254590909090909,False
+http://www.wikidata.org/entity/Q484048,Amélie,2001,10000000,174118254.0,174118254,drama film|comedy film|magic realist film|romantic comedy film,0,17.4118254,False
+http://www.wikidata.org/entity/Q484442,Spider-Man,2002,139000000,825025036.0,825025036,drama film|action film|science fiction film|coming-of-age film|superhero film,0,5.935431913669064,False
+http://www.wikidata.org/entity/Q485677,"I'm a Cyborg, But That's OK",2006,3000000,4642401.0,4642401,drama film|science fiction film|romantic comedy,0,1.547467,False
+http://www.wikidata.org/entity/Q488169,Memories of Murder,2003,2800000,1166717.0,1166717,drama film|black comedy|satire|detective fiction|mystery film|drama fiction|crime thriller film|police procedural film,0,0.41668464285714285,False
+http://www.wikidata.org/entity/Q243983,Rise of the Planet of the Apes,2011,93000000,481800873.0,481800873,drama film|action film|science fiction film|dystopian film,0,5.180654548387097,False
+http://www.wikidata.org/entity/Q244931,In Bruges,2008,15000000,39628029.0,39628029,drama film|comedy film|action film|buddy film|crime film|Christmas film,0,2.6418686,False
+http://www.wikidata.org/entity/Q246228,Confessions of a Teenage Drama Queen,2004,15000000,33251890.0,33251890,drama film|comedy film|musical film|comedy drama|teen film,0,2.2167926666666666,False
+http://www.wikidata.org/entity/Q465275,Fantastic Mr. Fox,2009,40000000,46474181.0,46474181,comedy film|action film|melodrama|family film,0,1.161854525,False
+http://www.wikidata.org/entity/Q469624,Planet of the Apes,2001,100000000,362211740.0,362211740,action film|science fiction film|post-apocalyptic film|speculative fiction film|time-travel film|dystopian film,0,3.6221174,False
+http://www.wikidata.org/entity/Q115175910,Megalopolis,2024,136000000,14387154.0,14387154,drama film|science fiction film|epic film,0,0.10578789705882354,False
+http://www.wikidata.org/entity/Q485803,"The Chronicles of Narnia: The Lion, the Witch and the Wardrobe",2005,180000000,745013115.0,745013115,fantasy film|action film|Christmas film,0,4.13896175,False
+http://www.wikidata.org/entity/Q109905743,The Woman King,2022,50000000,97250903.0,97250903,drama film|action film|epic film|historical film,0,1.94501806,False
+http://www.wikidata.org/entity/Q110617876,The Creator,2023,80000000,61829037.0,61829037,drama film|science fiction film|post-apocalyptic film|science fiction action film|dystopian film,0,0.7728629625,False
+http://www.wikidata.org/entity/Q112909147,Gran Turismo,2023,60000000,122076738.0,122076738,drama film|action film|biographical film|sport film,0,2.0346123,False
+http://www.wikidata.org/entity/Q114242678,Mufasa: The Lion King,2024,200000000,721078136.0,721078136,drama film|adventure film|musical film|family film,1,3.60539068,False
+http://www.wikidata.org/entity/Q115053037,Godzilla Minus One,2023,15000000,58463707.0,58463707,drama film|action film|horror film|adventure film|science fiction film|disaster film|kaiju|Japanese mythology|thriller film|monster film,1,3.8975804666666667,False
+http://www.wikidata.org/entity/Q229603,Charlie's Angels: Full Throttle,2003,120000000,259200000.0,259200000,comedy film|action film|adventure film|martial arts film|female buddy film,1,2.16,False
+http://www.wikidata.org/entity/Q246283,Frozen,2013,150000000,1281508100.0,1281508100,comedy film|fantasy film|musical film|comedy drama|family film|cinematic fairy tale|coming-of-age film,0,8.543387333333333,False
+http://www.wikidata.org/entity/Q236728,Ponyo,2008,34000000,202400000.0,202400000,fantasy film|adventure film|children's film,0,5.952941176470588,False
+http://www.wikidata.org/entity/Q245172,Prince of Persia: The Sands of Time,2010,200000000,336365676.0,336365676,fantasy film|action film|swashbuckler film|time-travel film|sword-and-sandal film,0,1.68182838,False
+http://www.wikidata.org/entity/Q1253366,The Smurfs 2,2013,105000000,347545360.0,347545360,fantasy film|comedy film|children's film|family film|live-action/animated film,1,3.3099558095238097,False
+http://www.wikidata.org/entity/Q1218847,The Last Castle,2001,72000000,27642707.0,27642707,drama film|action film|prison film|thriller film,0,0.38392648611111113,False
+http://www.wikidata.org/entity/Q229808,The Amazing Spider-Man,2012,230000000,757930663.0,757930663,action film|science fiction film|teen film|biopunk|superhero film|thriller film,0,3.2953507086956524,False
+http://www.wikidata.org/entity/Q243643,Sherlock Holmes: A Game of Shadows,2011,125000000,543848418.0,543848418,action film|adventure film|mystery film|steampunk film|crime thriller film,1,4.350787344,False
+http://www.wikidata.org/entity/Q485725,I Saw the Devil,2010,6000000,12966357.0,12966357,action film|psychological thriller|splatter film|crime film,0,2.1610595,False
+http://www.wikidata.org/entity/Q110271518,Teenage Mutant Ninja Turtles: Mutant Mayhem,2023,70000000,111327215.0,50000000,comedy film|action film|animated film|adventure film|superhero film|ninja film,0,0.7142857142857143,False
+http://www.wikidata.org/entity/Q115516638,Wicked Little Letters,2023,12600000,27219729.0,27219729,comedy film,0,2.1602959523809524,False
+http://www.wikidata.org/entity/Q115859490,Sonic the Hedgehog 3,2024,122000000,492162604.0,492162604,comedy film|action film|animated film|adventure film|science fiction film|family film|live-action/animated film,1,4.034119704918033,False
+http://www.wikidata.org/entity/Q110585119,Hi-Five,2025,11000000,14125640.0,14125640,action film|speculative fiction film,0,1.284149090909091,False
+http://www.wikidata.org/entity/Q114802043,The Conjuring: Last Rites,2025,55000000,460164908.0,460164908,horror film|supernatural horror film,0,8.366634690909091,False
+http://www.wikidata.org/entity/Q1234664,Dog Soldiers,2002,2000000,3537283.0,3537283,horror film|action film|thriller film|werewolf film|black comedy film,0,1.7686415,False
+http://www.wikidata.org/entity/Q1253121,Down,2001,15000000,535658.0,535658,horror film|action film|science fiction film|black comedy film,0,0.035710533333333336,False
+http://www.wikidata.org/entity/Q470759,Kung Fu Hustle,2004,20000000,104882445.0,104882445,parody film|martial arts film|action comedy film,0,5.24412225,False
+http://www.wikidata.org/entity/Q111669794,Pearl,2022,1000000,9747742.0,9747742,psychological horror fiction|slasher film,1,9.747742,False
+http://www.wikidata.org/entity/Q112114745,The Holdovers,2023,13000000,48861614.0,48861614,comedy drama|Christmas film,0,3.758585692307692,False
+http://www.wikidata.org/entity/Q112039665,Shelby Oaks,2024,2800000,8140300.0,8140300,mystery film|Duqu|supernatural horror film,0,2.90725,False
+http://www.wikidata.org/entity/Q109511080,Ticket to Paradise,2022,60000000,168505500.0,168505500,romantic comedy,0,2.808425,False
+http://www.wikidata.org/entity/Q201819,District 9,2009,30000000,210888950.0,210888950,drama film|action film|horror film|adventure film|independent film|science fiction film|mockumentary|biopunk|action thriller|thriller film|science fiction horror film|suspense film|dystopian film|science fiction action film,0,7.029631666666667,False
+http://www.wikidata.org/entity/Q202028,War of the Worlds,2005,132000000,603873119.0,603873119,drama film|action film|fantasy film|adventure film|science fiction film|disaster film|alien invasion|thriller film,0,4.574796356060606,False
+http://www.wikidata.org/entity/Q203560,1408,2007,25000000,132963417.0,132963417,drama film|horror film|ghost film|psychological horror film|thriller film,0,5.31853668,False
+http://www.wikidata.org/entity/Q387414,Orphan,2009,20000000,77912251.0,77912251,drama film|horror film|mystery film|thriller film,0,3.89561255,False
+http://www.wikidata.org/entity/Q200396,Sherlock Holmes,2009,90000000,524028679.0,524028679,action film|adventure film|mystery film|crime thriller film|buddy cop film|detective film,0,5.822540877777778,False
+http://www.wikidata.org/entity/Q200572,"I, Robot",2004,120000000,353133898.0,353133898,action film|cyberpunk|science fiction film|neo-noir|dystopian film|detective film,0,2.942782483333333,False
+http://www.wikidata.org/entity/Q1356402,Vertical Limit,2000,75000000,215700000.0,215700000,drama film|adventure film|action film|sport film|thriller film|survival film,0,2.876,False
+http://www.wikidata.org/entity/Q1368350,Tokyo Sonata,2008,2500000,943547.0,943547,drama film,0,0.3774188,False
+http://www.wikidata.org/entity/Q198028,ParaNorman,2012,60000000,107139399.0,107139399,fantasy film|comedy film|adventure film|comedy horror|family film|zombie comedy|ghost film,0,1.78565665,False
+http://www.wikidata.org/entity/Q112623225,Smile,2022,17000000,217408513.0,217408513,psychological horror film,0,12.78873605882353,False
+http://www.wikidata.org/entity/Q380981,Tropic Thunder,2008,92000000,195702963.0,195702963,comedy film|action film|parody film,0,2.1272061195652174,False
+http://www.wikidata.org/entity/Q390063,Fantastic Four: Rise of the Silver Surfer,2007,120000000,289000000.0,289000000,fantasy film|action film|science fiction film|superhero film,0,2.408333333333333,False
+http://www.wikidata.org/entity/Q151884,Tideland,2005,12000000,1072932.0,1072932,fantasy film|drama film,0,0.089411,False
+http://www.wikidata.org/entity/Q159638,Blade II,2002,54000000,155010032.0,155010032,fantasy film|action film|horror film|science fiction film|neo-noir|superhero film|thriller film|vampire film|science fiction horror film|science fiction action film,0,2.870556148148148,False
+http://www.wikidata.org/entity/Q160071,Twilight,2008,37000000,393600000.0,393600000,fantasy film|drama film|action film|romance film|teen film|melodrama|vampire film,0,10.637837837837838,False
+http://www.wikidata.org/entity/Q150804,The Pianist,2002,35000000,120072577.0,120072577,drama film|biographical film|musical film|war film|historical film,0,3.4306450571428573,False
+http://www.wikidata.org/entity/Q151870,Runaway Jury,2003,60000000,80154140.0,80154140,drama film|trial film,0,1.3359023333333333,False
+http://www.wikidata.org/entity/Q158759,Unknown,2011,30000000,135710029.0,135710029,drama film|action film|mystery film,0,4.523667633333333,False
+http://www.wikidata.org/entity/Q159054,Valkyrie,2008,80000000,200276784.0,200276784,drama film|biographical film|war film|historical film|political thriller film,0,2.5034598,False
+http://www.wikidata.org/entity/Q156608,The Bourne Supremacy,2004,75000000,290835269.0,290835269,action film|thriller film|spy film|action thriller,1,3.8778035866666665,False
+http://www.wikidata.org/entity/Q155476,The Fast and the Furious,2001,38000000,207517509.0,207517509,action film|crime film|thriller film,0,5.460987078947368,False
+http://www.wikidata.org/entity/Q512576,MirrorMask,2005,4000000,973613.0,973613,fantasy film|adventure film|dark fantasy,0,0.24340325,False
+http://www.wikidata.org/entity/Q1388653,Pacific Rim,2013,190000000,411002906.0,411002906,adventure film|action film|superhero film|speculative fiction film|alien invasion|dystopian film|apocalyptic film,0,2.1631731894736843,False
+http://www.wikidata.org/entity/Q388319,Star Trek: Nemesis,2002,60000000,67336470.0,67336470,action film|adventure film|science fiction film,1,1.1222745,False
+http://www.wikidata.org/entity/Q401976,Fast Five,2011,125000000,626137675.0,626137675,action film|heist film|crime film|crime thriller film,1,5.0091014,False
+http://www.wikidata.org/entity/Q392530,Treasure Planet,2002,140000000,110041363.0,110041363,space opera,0,0.7860097357142857,False
+http://www.wikidata.org/entity/Q505790,Mission: Impossible 2,2000,125000000,546388108.0,546388108,action film|spy film|thriller film,1,4.371104864,False
+http://www.wikidata.org/entity/Q510864,Timecrimes,2007,2600000,564474.0,564474,science fiction film,0,0.21710538461538462,False
+http://www.wikidata.org/entity/Q272608,Mulholland Drive,2001,15000000,20271905.0,20271905,drama film|fantasy film|crime film|independent film|experimental film|horror film|romance film|art film|surrealist film|mystery film|LGBTQ-related film|crime drama film|psychological drama film|psychological horror film|psychological thriller film|neo-noir|thriller film|suspense film|crime thriller film,0,1.3514603333333333,False
+http://www.wikidata.org/entity/Q255260,A Tale of Two Sisters,2003,3700000,1062878.0,1062878,drama film|horror film|psychological horror fiction|mystery film,0,0.2872643243243243,False
+http://www.wikidata.org/entity/Q260379,Hero,2002,31000000,177395557.0,177395557,drama film|action film|martial arts film,0,5.722437322580645,False
+http://www.wikidata.org/entity/Q260509,Submarine,2010,1500000,4581937.0,4581937,drama film|teen film|coming-of-age film|romantic comedy film,0,3.0546246666666668,False
+http://www.wikidata.org/entity/Q270385,Pride & Prejudice,2005,28000000,128010694.0,128010694,drama film|romance film,0,4.5718105,False
+http://www.wikidata.org/entity/Q525415,My Big Fat Greek Wedding,2002,5000000,368744044.0,368744044,romantic comedy,0,73.7488088,True
+http://www.wikidata.org/entity/Q1130310,The Skin I Live In,2011,13500000,33716389.0,33716389,drama film|thriller film,0,2.4975102962962965,False
+http://www.wikidata.org/entity/Q568133,Another Year,2010,8000000,19722766.0,19722766,drama film,0,2.46534575,False
+http://www.wikidata.org/entity/Q571032,Django Unchained,2012,100000000,426074373.0,426074373,drama film|Western film|action film|revisionist Western|blaxploitation film|comedy drama|historical drama film|historical film,0,4.26074373,False
+http://www.wikidata.org/entity/Q573743,Ip Man,2008,11715578,22108789.0,22108789,drama film|action film|biographical film|martial arts film|historical film,0,1.887127463962939,False
+http://www.wikidata.org/entity/Q574986,Harry Brown,2009,7300000,10371451.0,10371451,drama film|crime film|neo-noir,0,1.4207467123287671,False
+http://www.wikidata.org/entity/Q249215,Project X,2012,12000000,102731865.0,102731865,comedy film|teen film|found footage film,0,8.56098875,False
+http://www.wikidata.org/entity/Q495134,Sympathy for Lady Vengeance,2005,4500000,23834149.0,23834149,drama film|crime film|thriller film,0,5.296477555555556,False
+http://www.wikidata.org/entity/Q550558,The Muppets,2011,45000000,165184237.0,165184237,comedy film|musical film,0,3.6707608222222223,False
+http://www.wikidata.org/entity/Q576367,U-571,2000,62000000,127666415.0,127666415,action film|war film,0,2.0591357258064518,False
+http://www.wikidata.org/entity/Q249967,Hotel Transylvania,2012,85000000,358400000.0,358400000,monster film|family film|vampire film|werewolf film|comedy horror film|zombie film,0,4.216470588235294,False
+http://www.wikidata.org/entity/Q1129534,Norbit,2007,60000000,159814490.0,159814490,romantic comedy|slapstick|LGBTQ-related film,0,2.663574833333333,False
+http://www.wikidata.org/entity/Q206497,The Blind Side,2009,29000000,309208309.0,309208309,drama film|biographical film|comedy drama|American football film|white savior film,0,10.66235548275862,False
+http://www.wikidata.org/entity/Q210364,Shutter Island,2010,80000000,294800000.0,294800000,drama film|action film|horror film|adventure film|crime film|neo-noir|suspense film|crime thriller film|mystery film|thriller film|psychological horror film|psychological thriller film|crime drama film|psychological drama film,0,3.685,False
+http://www.wikidata.org/entity/Q548888,The Little Vampire,2000,35000000,27965865.0,27965865,fantasy film|comedy horror|vampire film|children's film,0,0.7990247142857143,False
+http://www.wikidata.org/entity/Q539269,Bad Boys II,2003,130000000,273339556.0,273339556,action film|comedy film|buddy cop film|hood film,1,2.1026119692307694,False
+http://www.wikidata.org/entity/Q549908,Spy Kids 2: The Island of Lost Dreams,2002,38000000,119723358.0,119723358,comedy film|action film|adventure film|family film|spy film,1,3.1506146842105265,False
+http://www.wikidata.org/entity/Q209538,Iron Man 3,2013,200000000,1214811252.0,1214811252,comedy film|action film|adventure film|science fiction film|superhero film,0,6.07405626,False
+http://www.wikidata.org/entity/Q638386,Flightplan,2005,55000000,223387299.0,223387299,drama film|mystery film|thriller film,0,4.061587254545454,False
+http://www.wikidata.org/entity/Q640450,Doubt,2008,20000000,51699984.0,51699984,drama film,0,2.5849992,False
+http://www.wikidata.org/entity/Q640561,A Separation,2011,800000,24426169.0,24426169,drama film,0,30.53271125,False
+http://www.wikidata.org/entity/Q640695,Metropolis,2001,15000000,10258149.0,10258149,drama film|science fiction film|dystopian film,0,0.6838766,False
+http://www.wikidata.org/entity/Q64744044,Soul,2020,150000000,120957731.0,120957731,fantasy film|adventure film|comedy drama|ghost film,0,0.8063848733333333,False
+http://www.wikidata.org/entity/Q59551547,The French Dispatch,2021,25000000,46333545.0,46333545,drama film|comedy drama|romance film,0,1.8533418,False
+http://www.wikidata.org/entity/Q60852120,The Wolf's Call,2019,22400000,24400000.0,24400000,drama film|thriller film|fiction film,0,1.0892857142857142,False
+http://www.wikidata.org/entity/Q62721520,1917,2019,95000000,384919389.0,384919389,drama film|war film,0,4.051783042105263,False
+http://www.wikidata.org/entity/Q65066669,The Father,2020,20000000,24777948.0,24777948,drama film|psychological film,0,1.2388974,False
+http://www.wikidata.org/entity/Q61448040,Parasite,2019,13200000,263136741.0,263136741,black comedy|comedy drama|thriller film,0,19.93460159090909,False
+http://www.wikidata.org/entity/Q205028,Iron Man 2,2010,200000000,623933331.0,623933331,action film|adventure film|science fiction film|superhero film,0,3.119666655,False
+http://www.wikidata.org/entity/Q65972529,Ne Zha,2019,20000000,726000000.0,726000000,fantasy film|action film,0,36.3,False
+http://www.wikidata.org/entity/Q211009,Van Helsing,2004,160000000,300157638.0,300157638,fantasy film|action film|horror film|swashbuckler film|adventure film|vampire film|crossover fiction|werewolf film|mystery film|thriller film,0,1.8759852375,False
+http://www.wikidata.org/entity/Q318975,Atlantis: The Lost Empire,2001,90000000,186053725.0,186053725,drama film|fantasy film|action film|adventure film|science fiction film|coming-of-age film,0,2.067263611111111,False
+http://www.wikidata.org/entity/Q206374,The Expendables,2010,80000000,274500000.0,274500000,action film|thriller film,0,3.43125,False
+http://www.wikidata.org/entity/Q60501923,Jumanji: The Next Level,2019,125000000,800059707.0,800059707,comedy film|adventure film|action comedy film,1,6.400477656,False
+http://www.wikidata.org/entity/Q65084655,Palm Springs,2020,5000000,1512871.0,1512871,comedy film,0,0.3025742,False
+http://www.wikidata.org/entity/Q330332,Mr. Bean's Holiday,2007,25000000,232225908.0,232225908,comedy film|slapstick|road movie|family film,1,9.28903632,False
+http://www.wikidata.org/entity/Q328695,Superman Returns,2006,270000000,391081192.0,391081192,action film|science fiction film,1,1.4484488592592593,False
+http://www.wikidata.org/entity/Q324557,Resident Evil: Afterlife,2010,60000000,300200000.0,300200000,action film|horror film|science fiction film|girls with guns|thriller film|post-apocalyptic film|biopunk|science fiction horror film|zombie film,1,5.003333333333333,False
+http://www.wikidata.org/entity/Q638544,Oblivion,2013,160000000,286168572.0,286168572,action film|science fiction film|post-apocalyptic film|alien invasion|thriller film|dystopian film,0,1.788553575,False
+http://www.wikidata.org/entity/Q1197932,Magic Mike,2012,7000000,167282206.0,167282206,drama film|comedy film|sexploitation film|melodrama,0,23.897458,False
+http://www.wikidata.org/entity/Q64145552,The Conjuring: The Devil Made Me Do It,2021,39000000,206444123.0,206444123,horror film|mystery film|thriller film|ghost film,1,5.293439051282052,False
+http://www.wikidata.org/entity/Q64174907,Candyman,2021,25000000,77411570.0,77411570,horror film|slasher film|blaxploitation film|supernatural horror film,1,3.0964628,False
+http://www.wikidata.org/entity/Q67279679,Halloween Kills,2021,20000000,131647155.0,131647155,horror film|slasher film,1,6.58235775,False
+http://www.wikidata.org/entity/Q67628998,The Platform,2019,1203235,1090116.0,1090116,horror film|science fiction film|thriller film|speculative fiction film|dystopian film,0,0.905987608405673,False
+http://www.wikidata.org/entity/Q67171881,Uncharted,2022,120000000,231194293.0,231194293,action film|adventure film,0,1.9266191083333333,False
+http://www.wikidata.org/entity/Q637169,Cloudy with a Chance of Meatballs,2009,100000000,243000000.0,243000000,disaster film|family film|teen film|flashback film|fantasy film|comedy film|science fiction comedy,0,2.43,False
+http://www.wikidata.org/entity/Q65768604,Thor: Love and Thunder,2022,250000000,760928081.0,760928081,adventure film|action film|science fiction film|superhero film,0,3.043712324,False
+http://www.wikidata.org/entity/Q65090801,The 355,2022,75000000,27854237.0,27854237,action film|girls with guns|spy film|action thriller,0,0.37138982666666664,False
+http://www.wikidata.org/entity/Q273568,Charlie Wilson's War,2007,75000000,119483446.0,119483446,drama film|biographical film|spy film|political drama,0,1.5931126133333333,False
+http://www.wikidata.org/entity/Q273978,"Crouching Tiger, Hidden Dragon",2000,15000000,213500000.0,213500000,drama film|fantasy film|action film|adventure film|martial arts film|romance film,0,14.233333333333333,False
+http://www.wikidata.org/entity/Q65091255,The Green Knight,2021,15000000,18888418.0,18888418,speculative fiction film|medieval film|sword and sorcery film,0,1.2592278666666668,False
+http://www.wikidata.org/entity/Q277157,Cloudy with a Chance of Meatballs 2,2013,78000000,274325949.0,274325949,fantasy film|comedy film|teen film|family film,1,3.5169993461538462,False
+http://www.wikidata.org/entity/Q313884,Just Married,2003,18000000,101564935.0,101564935,romantic comedy film,0,5.642496388888889,False
+http://www.wikidata.org/entity/Q118904382,How to Train Your Dragon,2025,150000000,371482710.0,371482710,fantasy film|adventure film|action film|monster film|teen film|family film|sword and sorcery film,0,2.4765514,False
+http://www.wikidata.org/entity/Q276772,Dredd,2012,50000000,41037742.0,41037742,action film|science fiction film|dystopian film|buddy cop film,1,0.82075484,False
+http://www.wikidata.org/entity/Q277080,Taken,2008,25000000,226800000.0,226800000,action film|crime film|vigilante film|thriller film,0,9.072,False
+http://www.wikidata.org/entity/Q275432,Rango,2011,135000000,245724603.0,245724603,Western film|comedy film|adventure film|children's film,0,1.8201822444444444,False
+http://www.wikidata.org/entity/Q25188,Inception,2010,160000000,836848102.0,836848102,drama film|action film|adventure film|heist film|science fiction film|mystery film|thriller film|science fiction action film,0,5.2303006375,False
+http://www.wikidata.org/entity/Q26751,Moon,2009,5000000,9760104.0,9760104,drama film|adventure film|science fiction film|hard science fiction|arthouse science fiction film|survival film,0,1.9520208,False
+http://www.wikidata.org/entity/Q28196,World War Z,2013,190000000,540007876.0,540007876,drama film|action film|horror film|adventure film|science fiction film|thriller film|post-apocalyptic film|zombie film|apocalyptic film,0,2.8421467157894735,False
+http://www.wikidata.org/entity/Q124077893,Trap,2024,30000000,83677281.0,83677281,horror film|crime film|mystery film|thriller film|suspense film|crime thriller film|psychological drama film|psychological horror film|psychological thriller film|crime drama film,0,2.7892427,False
+http://www.wikidata.org/entity/Q100889636,Decision to Leave,2022,10000000,22863325.0,22863325,drama film|mystery film|romance film|police film,0,2.2863325,False
+http://www.wikidata.org/entity/Q84362533,Elvis,2022,85000000,272075000.0,272075000,drama film|biographical film|musical film|gambling film,0,3.2008823529411763,False
+http://www.wikidata.org/entity/Q85790963,Operation Mincemeat,2021,6300000,15710164.0,15710164,drama film|war film,0,2.4936768253968253,False
+http://www.wikidata.org/entity/Q94525569,Three Thousand Years of Longing,2022,60000000,20282422.0,20282422,drama film|fantasy film|epic film|romance film|melodrama|speculative fiction film,0,0.33804036666666665,False
+http://www.wikidata.org/entity/Q100801718,Don't Worry Darling,2022,20000000,87609403.0,87609403,drama film|horror film|psychological thriller|mystery film|thriller film,0,4.38047015,False
+http://www.wikidata.org/entity/Q276415,A Cinderella Story,2004,19000000,70067909.0,70067909,teen film|children's film|romantic comedy film,0,3.687784684210526,False
+http://www.wikidata.org/entity/Q274748,The Hangover Part II,2011,80000000,586764305.0,586764305,action comedy film|LGBTQ-related film,0,7.3345538125,False
+http://www.wikidata.org/entity/Q83965418,Nobody,2021,16000000,56700000.0,56700000,comedy film|action film|thriller film|black comedy film|vigilante film,0,3.54375,False
+http://www.wikidata.org/entity/Q84712809,Shazam! Fury of the Gods,2023,125000000,133438006.0,133438006,comedy film|action film|adventure film|superhero film,0,1.067504048,False
+http://www.wikidata.org/entity/Q85877683,Detective Chinatown 3,2021,116630000,686257563.0,686257563,comedy film|action film|adventure film,1,5.884056957901055,False
+http://www.wikidata.org/entity/Q103372692,Encanto,2021,150000000,255405360.0,255405360,fantasy film|musical film,0,1.7027024,False
+http://www.wikidata.org/entity/Q104409060,Lightyear,2022,200000000,225920995.0,225920995,comedy film|adventure film|science fiction film|family film|animated film with LGBT character(s)|superhero fiction,1,1.129604975,False
+http://www.wikidata.org/entity/Q80322358,John Wick: Chapter 4,2023,100000000,137817950.0,137817950,action film|adventure film|crime film|neo-noir|action thriller,1,1.3781795,False
+http://www.wikidata.org/entity/Q83808444,Everything Everywhere All at Once,2022,25000000,97737200.0,97737200,action film|science fiction film|martial arts film|comedy drama|psychedelic film|absurdist fiction,0,3.909488,False
+http://www.wikidata.org/entity/Q87220566,The Unbearable Weight of Massive Talent,2022,30000000,29116320.0,29116320,action film,0,0.970544,False
+http://www.wikidata.org/entity/Q89474225,The Marvels,2023,220000000,206136557.0,206136557,action film|adventure film|science fiction film,0,0.93698435,False
+http://www.wikidata.org/entity/Q212123,Vicky Cristina Barcelona,2008,15500000,96409830.0,96409830,drama film|comedy drama|LGBTQ-related film|romantic comedy film,0,6.219989032258065,False
+http://www.wikidata.org/entity/Q213081,Star Trek,2009,150000000,385700000.0,385700000,drama film|science fiction film|adventure film|action film,1,2.5713333333333335,False
+http://www.wikidata.org/entity/Q213411,Cast Away,2000,90000000,429632142.0,429632142,drama film|adventure film|robinsonade,0,4.773690466666666,False
+http://www.wikidata.org/entity/Q215365,Brother Bear,2003,46000000,250397798.0,250397798,drama film|fantasy film|comedy film|musical film|buddy film|comedy drama|children's film|family film|coming-of-age film,0,5.443430391304348,False
+http://www.wikidata.org/entity/Q1145275,Windtalkers,2002,115000000,77628265.0,77628265,drama film|action film|war film,0,0.6750283913043478,False
+http://www.wikidata.org/entity/Q1147689,The Grey,2011,25000000,81249176.0,81249176,drama film|action film|adventure film|thriller film|survival film,0,3.24996704,False
+http://www.wikidata.org/entity/Q1151947,The Life Aquatic with Steve Zissou,2004,50000000,34809623.0,34809623,drama film|comedy film|pirate film|magic realist film,0,0.69619246,False
+http://www.wikidata.org/entity/Q1183268,"Yours, Mine and Ours",2005,45000000,72662923.0,72662923,comedy film,0,1.6147316222222223,False
+http://www.wikidata.org/entity/Q212804,The Ring,2002,48000000,249348933.0,249348933,horror film|psychological horror fiction|mystery film|thriller film|ghost film,0,5.1947694375,False
+http://www.wikidata.org/entity/Q214014,21 Jump Street,2012,55000000,201585328.0,201585328,comedy film|action film|buddy film|crime film|teen film|buddy cop film,0,3.6651877818181817,False
+http://www.wikidata.org/entity/Q213208,The Fast and the Furious: Tokyo Drift,2006,85000000,158964610.0,158964610,action film|crime thriller film,1,1.8701718823529412,False
+http://www.wikidata.org/entity/Q87126244,The Northman,2022,70000000,68605207.0,68605207,epic film|thriller film|medieval film|historical film,0,0.9800743857142857,False
+http://www.wikidata.org/entity/Q88563268,Scream,2022,24000000,140041405.0,140041405,metafiction|slasher film|comedy horror film,1,5.835058541666666,False
+http://www.wikidata.org/entity/Q125908027,The Naked Gun,2025,42000000,102147396.0,102147396,action comedy film,1,2.432080857142857,False
+http://www.wikidata.org/entity/Q1473804,High Fidelity,2000,30000000,47126295.0,47126295,drama film|comedy film|musical film|comedy drama|romantic comedy film,0,1.5708765,False
+http://www.wikidata.org/entity/Q101245207,The Wolf of Snow Hollow,2020,2000000,266963.0,266963,detective film|werewolf film|comedy horror film,0,0.1334815,False
+http://www.wikidata.org/entity/Q1164740,The American,2010,20000000,67876281.0,67876281,thriller film,0,3.39381405,False
+http://www.wikidata.org/entity/Q596085,Jonah Hex,2010,47000000,10903312.0,10903312,Western film|action film|fantasy film|comedy film|horror film,0,0.23198536170212766,False
+http://www.wikidata.org/entity/Q593123,My Winnipeg,2007,500000,316743.0,316743,documentary film,0,0.633486,False
+http://www.wikidata.org/entity/Q1452656,Freddy Got Fingered,2001,14000000,14343028.0,14343028,comedy film,0,1.024502,False
+http://www.wikidata.org/entity/Q579928,The SpongeBob SquarePants Movie,2004,30000000,141067127.0,141067127,comedy film|buddy film|family film|teen film|live-action/animated film,0,4.702237566666667,False
+http://www.wikidata.org/entity/Q590216,Oz the Great and Powerful,2013,215000000,493311825.0,493311825,fantasy film|comedy film|adventure film|family film,0,2.294473604651163,False
+http://www.wikidata.org/entity/Q1460779,Repo Men,2010,32000000,18409891.0,18409891,cyberpunk|action film|science fiction film|biopunk|thriller film|dystopian film,0,0.57530909375,False
+http://www.wikidata.org/entity/Q55402791,The Lighthouse,2019,11000000,18178770.0,18178770,drama film|fantasy film|horror film,0,1.6526154545454546,False
+http://www.wikidata.org/entity/Q56529453,Thunder Road,2018,200000,458064.0,458064,drama film,0,2.29032,False
+http://www.wikidata.org/entity/Q56816969,Death on the Nile,2022,90000000,137307235.0,137307235,drama film|crime film|mystery film|detective film,1,1.5256359444444445,False
+http://www.wikidata.org/entity/Q56881140,Little Women,2019,40000000,218843645.0,218843645,drama film,0,5.471091125,False
+http://www.wikidata.org/entity/Q57982486,Knives Out,2019,40000000,196103961.0,196103961,drama film|comedy film|crime film|mystery film|thriller film,0,4.902599025,False
+http://www.wikidata.org/entity/Q58701890,Cats,2019,95000000,17090175.0,17090175,drama film|fantasy film|comedy drama|musical film,0,0.1798965789473684,False
+http://www.wikidata.org/entity/Q454398,The Smurfs,2011,110000000,563749323.0,563749323,fantasy film|comedy film|children's film,0,5.124993845454545,False
+http://www.wikidata.org/entity/Q461540,Hellboy,2004,66000000,99378985.0,99378985,fantasy film|action film|horror film|post-apocalyptic film|monster film|superhero film|thriller film|zombie film|apocalyptic film,0,1.505742196969697,False
+http://www.wikidata.org/entity/Q1500141,Land of the Dead,2005,15000000,47074133.0,47074133,action film|horror film|science fiction film|post-apocalyptic film|science fiction horror film|zombie film,1,3.138275533333333,False
+http://www.wikidata.org/entity/Q56906869,Monster Hunter,2020,60000000,42145959.0,42145959,action film|fantasy film|adventure film|science fiction film|monster film|thriller film,0,0.70243265,False
+http://www.wikidata.org/entity/Q59238943,Honest Thief,2020,30000000,31220247.0,31220247,action film|crime thriller film|thriller film,0,1.0406749,False
+http://www.wikidata.org/entity/Q56000996,Us,2019,20000000,255185482.0,255185482,action film|horror film|psychological horror fiction|science fiction film|thriller film,0,12.7592741,False
+http://www.wikidata.org/entity/Q56064745,Dora and the Lost City of Gold,2019,49000000,120597108.0,120597108,action film|fantasy film|comedy film|adventure film|teen film|mystery film|family film|treasure hunt film|fantasy comedy film,0,2.461165469387755,False
+http://www.wikidata.org/entity/Q56559254,Hobbs & Shaw,2019,200000000,759056935.0,759056935,action film|thriller film,1,3.795284675,False
+http://www.wikidata.org/entity/Q55388281,Missing Link,2019,102300000,26565710.0,26565710,comedy film|adventure film,0,0.2596843597262952,False
+http://www.wikidata.org/entity/Q56277622,A Shaun the Sheep Movie: Farmageddon,2019,25000000,16489589.0,16489589,comedy film|adventure film|science fiction film|family film,1,0.65958356,False
+http://www.wikidata.org/entity/Q57314399,Playmobil: The Movie,2019,75000000,16349303.0,16349303,comedy film|adventure film|live-action/animated film,0,0.21799070666666667,False
+http://www.wikidata.org/entity/Q58815115,Ready or Not,2019,6000000,57615777.0,57615777,horror film|black comedy film|thriller film,0,9.6026295,False
+http://www.wikidata.org/entity/Q57966215,The Wandering Earth,2019,75000000,699760773.0,699760773,science fiction film|disaster film|post-apocalyptic film,0,9.33014364,False
+http://www.wikidata.org/entity/Q722682,Hannibal,2001,87000000,351692268.0,351692268,drama film|action film|horror film|romance film|crime film|mystery film|thriller film|crime fiction|psychological thriller film|crime drama film|crime thriller film|romantic horror film|psychological drama film|psychological horror film,1,4.042439862068965,False
+http://www.wikidata.org/entity/Q727846,Elizabeth: The Golden Age,2007,55000000,75782758.0,75782758,drama film|biographical film,1,1.3778683272727272,False
+http://www.wikidata.org/entity/Q28891,Wreck-It Ralph,2012,165000000,471222889.0,471222889,fantasy film|comedy film|adventure film|science fiction film|comedy drama|family film|crossover fiction,0,2.855896296969697,False
+http://www.wikidata.org/entity/Q29011,Howl's Moving Castle,2004,24000000,236323601.0,236323601,drama film|fantasy film|adventure film|science fiction film|anti-war film|fantasy anime and manga,0,9.846816708333334,False
+http://www.wikidata.org/entity/Q35951,Ice Age: Continental Drift,2012,95000000,877244782.0,877244782,fantasy film|comedy film|adventure film|teen film|family film,1,9.2341556,False
+http://www.wikidata.org/entity/Q41754,Ghost Rider,2007,110000000,228738393.0,228738393,fantasy film|action film|horror film|superhero film,0,2.079439936363636,False
+http://www.wikidata.org/entity/Q41854,Ghost Rider: Spirit of Vengeance,2012,57000000,132563930.0,132563930,fantasy film|action film|horror film|superhero film,0,2.3256829824561405,False
+http://www.wikidata.org/entity/Q721737,Tales from Earthsea,2006,22000000,75500000.0,75500000,fantasy film|high fantasy|fantasy anime and manga,0,3.4318181818181817,False
+http://www.wikidata.org/entity/Q42051,Star Wars: Episode III – Revenge of the Sith,2005,113000000,905595947.0,905595947,fantasy film|action film|adventure film|space opera|science fiction film|epic film|dystopian film,1,8.014123424778761,False
+http://www.wikidata.org/entity/Q36092,Lilo & Stitch,2002,80000000,273144151.0,273144151,comedy film|science fiction film|comedy drama|buddy film,0,3.4143018875,False
+http://www.wikidata.org/entity/Q729788,Hot Fuzz,2007,16000000,80743363.0,80743363,comedy film|action film|buddy film|parody film|crime film,1,5.0464601875,False
+http://www.wikidata.org/entity/Q1304902,Fever Pitch,2005,30000000,50605163.0,50605163,drama film|romantic comedy film,0,1.6868387666666667,False
+http://www.wikidata.org/entity/Q1324090,Shadow of the Vampire,2000,8000000,11155214.0,11155214,drama film|horror film|vampire film,0,1.39440175,False
+http://www.wikidata.org/entity/Q1296385,Snow Day,2000,13000000,62464731.0,62464731,comedy film|children's film,0,4.8049793076923075,False
+http://www.wikidata.org/entity/Q715374,Initial D,2005,12000000,10793051.0,10793051,action film|teen film,0,0.8994209166666667,False
+http://www.wikidata.org/entity/Q128848,Y tu mamá también,2001,5000000,33616692.0,33616692,drama film|comedy film|romance film|LGBTQ-related film|coming-of-age film,0,6.7233384,False
+http://www.wikidata.org/entity/Q132266,Fun with Dick and Jane,2005,100000000,202026112.0,202026112,comedy film|heist film|detective film,0,2.02026112,False
+http://www.wikidata.org/entity/Q137109,The Shaggy Dog,2006,50000000,87134280.0,87134280,comedy film|fantasy film,0,1.7426856,False
+http://www.wikidata.org/entity/Q352431,Adaptation,2002,19000000,32801173.0,32801173,drama film|comedy film,0,1.7263775263157894,False
+http://www.wikidata.org/entity/Q128582,Mission to Mars,2000,100000000,110983407.0,110983407,action film|adventure film|science fiction film|thriller film,0,1.10983407,False
+http://www.wikidata.org/entity/Q377043,Splice,2009,30000000,27127620.0,27127620,horror film|science fiction film|biopunk,0,0.904254,False
+http://www.wikidata.org/entity/Q137584,Pitch Perfect,2012,17000000,115647737.0,115647737,musical film|teen film|romantic comedy film|LGBTQ-related film|female buddy film,0,6.80280805882353,False
+http://www.wikidata.org/entity/Q607363,This Is the End,2013,32000000,126041322.0,126041322,comedy film|fantasy film|disaster film|buddy film|apocalyptic film,0,3.9387913125,False
+http://www.wikidata.org/entity/Q51543,The Cat Returns,2002,20000000,65000000.0,65000000,fantasy film|drama film|children's film|drama anime and manga|fantasy anime and manga|adventure anime and manga|coming-of-age film,0,3.25,False
+http://www.wikidata.org/entity/Q53115,High School Musical 3: Senior Year,2008,13300000,252900000.0,252900000,drama film|comedy drama|musical film|teen film|romantic comedy film,1,19.015037593984964,False
+http://www.wikidata.org/entity/Q53719,Looper,2012,30000000,176506819.0,176506819,drama film|science fiction film|action film|crime thriller film|dystopian film,0,5.8835606333333335,False
+http://www.wikidata.org/entity/Q300345,A Cat in Paris,2010,7500000,2080634.0,2080634,comedy film|adventure film|crime film,0,0.2774178666666667,False
+http://www.wikidata.org/entity/Q305250,Ice Age,2002,59000000,383257136.0,383257136,comedy film|fantasy film|adventure film|family film|children's film,0,6.495883661016949,False
+http://www.wikidata.org/entity/Q308929,Training Day,2001,45000000,104876233.0,104876233,comedy film|action film|drama film|crime film|thriller film|buddy cop film|crime thriller film|neo-noir|hood film|gangster film|crime drama film|crime comedy film,0,2.3305829555555557,False
+http://www.wikidata.org/entity/Q1757288,Mad Max: Fury Road,2015,150000000,378858340.0,375709470,science fiction film|post-apocalyptic film|dystopian film|action film|adventure film,1,2.5047298,False
+http://www.wikidata.org/entity/Q283799,xXx,2002,120000000,277400000.0,277400000,action film|techno-thriller|spy film|thriller film,0,2.3116666666666665,False
+http://www.wikidata.org/entity/Q288173,Mission: Impossible III,2006,150000000,398479497.0,398479497,action film|adventure film|spy film|thriller film,1,2.65652998,False
+http://www.wikidata.org/entity/Q286868,Noah,2014,125000000,362637473.0,362637473,fantasy film|drama film|adventure film|epic film|apocalyptic film|speculative fiction film|sword-and-sandal film,0,2.901099784,False
+http://www.wikidata.org/entity/Q45394,The Cabin in the Woods,2012,30000000,70038838.0,70038838,comedy horror|science fiction film|comedy drama|slasher film|monster film|werewolf film|zombie film,0,2.3346279333333335,False
+http://www.wikidata.org/entity/Q108314506,The Banshees of Inisherin,2022,20000000,49262687.0,49262687,black comedy|drama film|comedy film|tragicomedy,0,2.46313435,False
+http://www.wikidata.org/entity/Q732960,Drive,2011,16000000,78714970.0,78714970,drama film|crime film|thriller film|neo-noir,0,4.919685625,False
+http://www.wikidata.org/entity/Q733059,Mongol,2007,18000000,26527510.0,26527510,drama film|war film|biographical film|historical film,0,1.4737505555555555,False
+http://www.wikidata.org/entity/Q738052,The Road,2009,25000000,27639579.0,27639579,drama film|post-apocalyptic film,0,1.10558316,False
+http://www.wikidata.org/entity/Q595,The Intouchables,2011,11500000,426588510.0,426588510,drama film|comedy film|biographical film,0,37.09465304347826,False
+http://www.wikidata.org/entity/Q4536,Matchstick Men,2003,62000000,65565672.0,65565672,drama film|heist film|crime film|comedy drama|black comedy film,0,1.0575108387096774,False
+http://www.wikidata.org/entity/Q105221616,"Hi, Mom",2021,59000000,822009764.0,822009764,fantasy film|comedy drama,0,13.932368881355933,False
+http://www.wikidata.org/entity/Q105359456,Ant-Man and the Wasp: Quantumania,2023,200000000,476069301.0,476069301,fantasy film|comedy film|action film|adventure film|science fiction film|thriller film,0,2.380346505,False
+http://www.wikidata.org/entity/Q104871482,Mrs. Harris Goes to Paris,2022,13000000,30877284.0,30877284,drama film,0,2.375175692307692,False
+http://www.wikidata.org/entity/Q107089587,The Worst Person in the World,2021,5600000,11824276.0,11824276,drama film|comedy film|romance film,0,2.111477857142857,False
+http://www.wikidata.org/entity/Q105970894,Sonic the Hedgehog 2,2022,110000000,401872904.0,401872904,comedy film|action film|adventure film|science fiction film|live-action/animated film,1,3.6533900363636365,False
+http://www.wikidata.org/entity/Q106953528,DC League of Super-Pets,2022,90000000,207357117.0,207357117,comedy film|action comedy film|superhero film,0,2.303967966666667,False
+http://www.wikidata.org/entity/Q108559256,"Lyle, Lyle, Crocodile",2022,50000000,110972933.0,110972933,comedy film|musical film|live-action/animated film,0,2.21945866,False
+http://www.wikidata.org/entity/Q104843787,Dog,2022,15000000,84774243.0,84774243,comedy film|road movie|comedy drama,0,5.6516162,False
+http://www.wikidata.org/entity/Q738152,The Green Hornet,2011,120000000,227800000.0,227800000,comedy film|fantasy film|action film|buddy film|science fiction film|crime film|superhero film,0,1.8983333333333334,False
+http://www.wikidata.org/entity/Q740489,Meet the Fockers,2004,80000000,516600000.0,516600000,comedy film,1,6.4575,False
+http://www.wikidata.org/entity/Q3082474,Frank,2014,1000000,2524835.0,2524835,drama film|comedy film,0,2.524835,False
+http://www.wikidata.org/entity/Q4444,Wanted,2008,75000000,342463063.0,342463063,action film|girls with guns|action thriller,0,4.566174173333334,False
+http://www.wikidata.org/entity/Q104889029,Blacklight,2022,43000000,15902207.0,15902207,action film|thriller film,0,0.3698187674418605,False
+http://www.wikidata.org/entity/Q107390449,Kraven the Hunter,2024,110000000,61985742.0,61985742,action film|science fiction film,0,0.5635067454545455,False
+http://www.wikidata.org/entity/Q3337646,Nebraska,2013,12000000,27682872.0,27682872,drama film|comedy drama,0,2.306906,False
+http://www.wikidata.org/entity/Q5815826,Coco,2017,225000000,807817888.0,807817888,drama film|comedy film|fantasy film|adventure film|musical film|family film|melodrama|ghost film|detective film,0,3.5903017244444446,False
+http://www.wikidata.org/entity/Q105584511,The Black Phone,2021,18000000,161400000.0,155928295,horror film|thriller film|ghost film|supernatural horror film,0,8.662683055555556,False
+http://www.wikidata.org/entity/Q105605250,X,2022,1000000,14660611.0,14660611,horror film|slasher film,0,14.660611,False
+http://www.wikidata.org/entity/Q107176162,Nope,2022,68000000,136198141.0,136198141,horror film|science fiction film|thriller film|mystery film,0,2.002913838235294,False
+http://www.wikidata.org/entity/Q651196,Hellboy II: The Golden Army,2008,85000000,168319243.0,168319243,fantasy film|action film|horror film|science fiction film|superhero film|monster film|science fiction horror film|science fiction action film|apocalyptic film,1,1.9802263882352942,False
+http://www.wikidata.org/entity/Q653303,Dragonball Evolution,2009,30000000,55720772.0,55720772,fantasy film|action film|adventure film|science fiction film,0,1.8573590666666666,False
+http://www.wikidata.org/entity/Q107273994,The Battle at Lake Changjin,2021,200000000,902172234.0,902172234,epic film|war film|drama fiction|historical film,0,4.51086117,False
+http://www.wikidata.org/entity/Q6296387,Rio 2,2014,103000000,500100000.0,500100000,comedy film|fantasy film|musical film|family film|flashback film,1,4.855339805825243,False
+http://www.wikidata.org/entity/Q739502,Sex and the City 2,2010,100000000,288300000.0,288300000,romantic comedy|comedy drama|sex comedy|LGBTQ-related film|female buddy film,1,2.883,False
+http://www.wikidata.org/entity/Q108314793,Retribution,2023,20000000,18685751.0,18685751,heist film|action thriller,0,0.93428755,False
+http://www.wikidata.org/entity/Q7561043,Final Destination,2000,23000000,112880294.0,112880294,horror film|slasher film|teen film|thriller film|supernatural film,0,4.907838869565217,False
+http://www.wikidata.org/entity/Q3234357,The Country Bears,2002,35000000,18012097.0,18012097,musical film|buddy film,0,0.5146313428571428,False
+http://www.wikidata.org/entity/Q3286391,A Star Is Born,2018,36000000,430718255.0,430718255,musical film|romance film|romantic drama,0,11.964395972222222,False
+http://www.wikidata.org/entity/Q631515,Blow,2001,53000000,83282296.0,83282296,drama film|biographical film|prison film|crime film,0,1.5713640754716982,False
+http://www.wikidata.org/entity/Q6945024,My Big Fat Independent Movie,2005,3000000,12155249.0,12155249,parody film,0,4.051749666666667,False
+http://www.wikidata.org/entity/Q3307866,Mia and the Migoo,2008,9400000,4508254.0,4508254,family film,0,0.4796014893617021,False
+http://www.wikidata.org/entity/Q632668,Coraline,2009,60000000,124596837.0,124596837,fantasy film|horror film|dark fantasy|thriller film|cinematic fairy tale|family film|stitchpunk|ghost film,0,2.07661395,False
+http://www.wikidata.org/entity/Q633131,Trollhunter,2010,3000000,5341098.0,5341098,fantasy film|docudrama|thriller film|comedy horror film,0,1.780366,False
+http://www.wikidata.org/entity/Q760093,Edge of Darkness,2010,80000000,81126522.0,81126522,drama film|action film|thriller film|crime thriller film,0,1.014081525,False
+http://www.wikidata.org/entity/Q864592,Battle Royale,2000,4500000,958989.0,958989,drama film|action film|splatter film|thriller film|dystopian film,0,0.21310866666666667,False
+http://www.wikidata.org/entity/Q9125658,Red Dragon,2002,78000000,209196298.0,209196298,drama film|horror film|crime film|thriller film|crime thriller film|psychological horror film|psychological thriller film|crime drama film|psychological drama film,1,2.6820038205128207,False
+http://www.wikidata.org/entity/Q11060926,A Walk Among the Tombstones,2014,28000000,58834384.0,58834384,drama film|crime film|crime thriller film|mystery film,0,2.101228,False
+http://www.wikidata.org/entity/Q60487,The Twilight Saga: Breaking Dawn – Part 2,2012,120000000,829746820.0,829746820,drama film|fantasy film|romance film|teen film|werewolf film|melodrama|vampire film,1,6.914556833333333,False
+http://www.wikidata.org/entity/Q60506,The Twilight Saga: Breaking Dawn – Part 1,2011,127000000,712205856.0,712205856,drama film|fantasy film|romance film|teen film|werewolf film|vampire film,1,5.607920125984252,False
+http://www.wikidata.org/entity/Q628154,Mission: Impossible – Ghost Protocol,2011,145000000,694713380.0,694713380,action film|spy film|thriller film,1,4.79112675862069,False
+http://www.wikidata.org/entity/Q753677,Gnomeo & Juliet,2011,36000000,193967670.0,193967670,fantasy film|musical film|romantic comedy|children's film,0,5.387990833333333,False
+http://www.wikidata.org/entity/Q753899,Scott Pilgrim vs. the World,2010,60000000,49421974.0,49421974,fantasy film|comedy film|action film|romantic comedy|absurdist fiction|action comedy film|LGBTQ-related film|magic realist film,0,0.8236995666666667,False
+http://www.wikidata.org/entity/Q752313,Bridget Jones's Diary,2001,26000000,334273313.0,334273313,comedy film|Christmas film|romantic comedy film,0,12.856665884615385,False
+http://www.wikidata.org/entity/Q59781,Titan A.E.,2000,75000000,36754634.0,36754634,action film|science fiction film|adventure film|dystopian film,0,0.49006178666666667,False
+http://www.wikidata.org/entity/Q862197,The Polar Express,2004,165000000,311365072.0,311365072,fantasy film|adventure film|musical film|children's film|family film|Christmas film,0,1.8870610424242424,False
+http://www.wikidata.org/entity/Q755523,Doom,2005,60000000,58072119.0,58072119,action film|horror film|science fiction film|monster film|thriller film|zombie film,0,0.96786865,False
+http://www.wikidata.org/entity/Q13099455,The Maze Runner,2014,34000000,348319861.0,348319861,fantasy film|action film|science fiction film|mystery film|post-apocalyptic film|thriller film|dystopian film,0,10.244701794117647,False
+http://www.wikidata.org/entity/Q11909982,Bridget Jones's Baby,2016,35000000,211952420.0,211952420,comedy film|romance film|melodrama,1,6.055783428571429,False
+http://www.wikidata.org/entity/Q864518,RoboCop,2014,100000000,242688965.0,242688965,cyberpunk|action film|science fiction film|superhero film|thriller film|police film|dystopian film,0,2.42688965,False
+http://www.wikidata.org/entity/Q8561227,Divergent,2014,85000000,288885818.0,288885818,action film|adventure film|romance film|post-apocalyptic film|thriller film|dystopian film,0,3.398656682352941,False
+http://www.wikidata.org/entity/Q858976,The Final Destination,2009,40000000,186167139.0,186167139,horror film|gore film,1,4.654178475,False
+http://www.wikidata.org/entity/Q658944,The Darjeeling Limited,2007,17500000,35310019.0,35310019,comedy film|drama film,0,2.0177153714285714,False
+http://www.wikidata.org/entity/Q675472,What Happens in Vegas,2008,35000000,219375797.0,219375797,comedy film|romantic comedy,0,6.2678799142857144,False
+http://www.wikidata.org/entity/Q673195,Solaris,2002,47000000,30002758.0,30002758,drama film|science fiction film|adventure film|romance film|mystery film|psychological drama film|arthouse science fiction film,0,0.6383565531914893,False
+http://www.wikidata.org/entity/Q675468,The Perks of Being a Wallflower,2012,13000000,33384127.0,33384127,drama film|romance film|teen film|coming-of-age film|LGBTQ-related film,0,2.5680097692307693,False
+http://www.wikidata.org/entity/Q1963995,72 Meters,2004,1600000,2392932.0,2392932,drama film|disaster film|thriller film,0,1.4955825,False
+http://www.wikidata.org/entity/Q2309964,Tetro,2009,5000000,2874474.0,2874474,drama film,0,0.5748948,False
+http://www.wikidata.org/entity/Q661847,Final Destination 5,2011,40000000,157887643.0,157887643,horror film|slasher film,1,3.947191075,False
+http://www.wikidata.org/entity/Q24672271,Kedi,2016,1000000,5037923.0,5037923,documentary film,0,5.037923,False
+http://www.wikidata.org/entity/Q672528,Down with Love,2003,35000000,39468111.0,39468111,romantic comedy,0,1.1276603142857142,False
+http://www.wikidata.org/entity/Q25136228,Annihilation,2018,40000000,43070915.0,43070915,drama film|action film|science fiction film|horror film|thriller film|science fiction horror film,0,1.076772875,False
+http://www.wikidata.org/entity/Q25136757,Call Me by Your Name,2017,3500000,43143046.0,43143046,drama film|romance film|romantic drama|LGBTQ-related film|coming-of-age film,0,12.32658457142857,False
+http://www.wikidata.org/entity/Q24301991,Christopher Robin,2018,75000000,197744377.0,197744377,drama film|comedy film|fantasy film|adventure film|family film|live-action/animated film,0,2.6365916933333335,False
+http://www.wikidata.org/entity/Q24733929,Frozen 2,2019,150000000,1450026933.0,1450026933,drama film|fantasy film|adventure film|musical film|family film,1,9.66684622,False
+http://www.wikidata.org/entity/Q24905490,The Death of Stalin,2017,13000000,24646055.0,24646055,drama film|black comedy film|political satire|satirical film,0,1.8958503846153847,False
+http://www.wikidata.org/entity/Q25136220,Fences,2016,24000000,64414761.0,64414761,drama film,0,2.683948375,False
+http://www.wikidata.org/entity/Q24832112,Incredibles 2,2018,200000000,1242805359.0,1242805359,comedy film|adventure film|action film|superhero film,1,6.214026795,False
+http://www.wikidata.org/entity/Q24904727,Gnomeo and Juliet 2: Sherlock Gnomes,2018,59000000,64436585.0,64436585,comedy film|adventure film|romantic comedy|family film,1,1.0921455084745764,False
+http://www.wikidata.org/entity/Q906633,Poseidon,2006,160000000,185000000.0,181674817,drama film|action film|disaster film,0,1.13546760625,False
+http://www.wikidata.org/entity/Q908816,The Secret of Kells,2009,8000000,3582797.0,3582797,drama film|fantasy film|adventure film|children's film,0,0.447849625,False
+http://www.wikidata.org/entity/Q13218260,"Like Father, Like Son",2013,31100000,37170163.0,37170163,drama film,0,1.1951820900321544,False
+http://www.wikidata.org/entity/Q13374569,Need for Speed,2014,66000000,203300000.0,203300000,drama film|action film|crime film|thriller film,0,3.08030303030303,False
+http://www.wikidata.org/entity/Q13417189,Interstellar,2014,165000000,701729206.0,701729206,drama film|science fiction film|adventure film|hard science fiction|thriller film|time-travel film|dystopian film,0,4.252904278787879,False
+http://www.wikidata.org/entity/Q13562077,The Drop,2014,12600000,18700000.0,18658381,drama film|crime film|neo-noir|thriller film,0,1.480823888888889,False
+http://www.wikidata.org/entity/Q14512114,Dracula Untold,2014,70000000,217124280.0,217124280,drama film|horror film|fantasy film|action film|adventure film|vampire film,0,3.1017754285714285,False
+http://www.wikidata.org/entity/Q14650496,Furious 7,2015,190000000,1515047671.0,1515047671,drama film|comedy film|action film|heist film|thriller film,1,7.973935110526316,False
+http://www.wikidata.org/entity/Q14920425,Gone Girl,2014,61000000,369330363.0,369330363,drama film|crime film|mystery film|thriller film|crime thriller film|detective film,0,6.054596114754099,False
+http://www.wikidata.org/entity/Q25136484,It,2017,35000000,701842551.0,701842551,fantasy film|horror film|mystery film|contemporary fantasy|supernatural film|psychological thriller film|thriller film|supernatural horror film|coming-of-age film,0,20.052644314285715,False
+http://www.wikidata.org/entity/Q25167044,Ralph Breaks the Internet,2018,175000000,529323962.0,529323962,fantasy film|comedy film|adventure film|action film|family film,1,3.0247083542857145,False
+http://www.wikidata.org/entity/Q888136,The Tale of the Princess Kaguya,2013,49000000,24706166.0,24706166,fantasy film|drama film,0,0.5042074693877551,False
+http://www.wikidata.org/entity/Q888131,The Wind Rises,2013,30000000,136533257.0,136533257,drama film|biographical film|coming-of-age film,0,4.551108566666667,False
+http://www.wikidata.org/entity/Q903885,Green Lantern,2011,200000000,219851172.0,219851172,fantasy film|action film|science fiction film|superhero film,0,1.09925586,False
+http://www.wikidata.org/entity/Q2060077,Walk Hard: The Dewey Cox Story,2007,35000000,20576198.0,20576198,parody film|musical film,0,0.5878913714285714,False
+http://www.wikidata.org/entity/Q907640,Team America: World Police,2004,32000000,50826898.0,50826898,war film|action film|marionette film|romantic comedy film|satirical film,0,1.5883405625,False
+http://www.wikidata.org/entity/Q25136235,Get Out,2017,4500000,255745157.0,255745157,comedy horror|horror film|mystery film|thriller film,0,56.83225711111111,True
+http://www.wikidata.org/entity/Q14522493,Hercules,2014,100000000,244819862.0,244819862,fantasy film|action film|sword-and-sandal film,0,2.44819862,False
+http://www.wikidata.org/entity/Q13619743,Minions,2015,74000000,1159398397.0,1159398397,comedy film|heist film|children's film,0,15.667545905405406,False
+http://www.wikidata.org/entity/Q14488725,The Man from U.N.C.L.E.,2015,75000000,107045109.0,107045109,comedy film|action film|heist film|buddy film|spy film,0,1.42726812,False
+http://www.wikidata.org/entity/Q2298194,Battle for Terra,2007,8000000,6195553.0,6195553,science fiction film,0,0.774444125,False
+http://www.wikidata.org/entity/Q1693691,The Way of the Gun,2000,8500000,13200972.0,13200972,drama film|action film|heist film,0,1.5530555294117647,False
+http://www.wikidata.org/entity/Q14370516,The Expendables 3,2014,90000000,214700000.0,214700000,action film|thriller film,1,2.3855555555555554,False
+http://www.wikidata.org/entity/Q1630741,Hot Rod,2007,25000000,14353654.0,14353654,comedy film|action film,0,0.57414616,False
+http://www.wikidata.org/entity/Q25431158,Deadpool 2,2018,110000000,785896609.0,785896609,superhero film|black comedy film|time-travel film|LGBTQ-related film,1,7.144514627272727,False
+http://www.wikidata.org/entity/Q784514,Clerks II,2006,5000000,26986174.0,26986174,comedy film|buddy film,1,5.3972348,False
+http://www.wikidata.org/entity/Q770850,Kung Pow! Enter the Fist,2002,10000000,16994625.0,16994625,parody film|martial arts film,0,1.6994625,False
+http://www.wikidata.org/entity/Q27480769,Lady Bird,2017,10000000,78986478.0,78986478,drama film|tragicomedy|comedy drama|LGBTQ-related film,0,7.8986478,False
+http://www.wikidata.org/entity/Q27689100,Murder on the Orient Express,2017,55000000,352789811.0,352789811,drama film|crime film|mystery film|detective film,0,6.4143602,False
+http://www.wikidata.org/entity/Q3404003,Prisoners,2013,46000000,122126687.0,122126687,drama film|crime film|vigilante film,0,2.6549279782608695,False
+http://www.wikidata.org/entity/Q3521099,The Grand Budapest Hotel,2014,25000000,174801324.0,173082189,drama film|tragicomedy|comedy film|adventure film|romance film|crime film,0,6.92328756,False
+http://www.wikidata.org/entity/Q3522637,The Secret Life of Walter Mitty,2013,90000000,188133322.0,188133322,drama film|fantasy film|comedy film,1,2.0903702444444443,False
+http://www.wikidata.org/entity/Q4103201,Boyhood,2014,4000000,57273049.0,57273049,drama film|coming-of-age film,0,14.31826225,False
+http://www.wikidata.org/entity/Q27958298,Darkest Hour,2017,30000000,150847274.0,150847274,drama film|biographical film|war film,0,5.028242466666667,False
+http://www.wikidata.org/entity/Q28114659,Thoroughbreds,2017,5000000,3187255.0,3187255,drama film|thriller film,0,0.637451,False
+http://www.wikidata.org/entity/Q27981586,Holmes & Watson,2018,42000000,40466970.0,40466970,comedy film|action film|mystery film,0,0.9634992857142857,False
+http://www.wikidata.org/entity/Q25627545,Ocean's 8,2018,70000000,297718711.0,297718711,comedy film|action film|heist film|crime film|thriller film|female buddy film,1,4.253124442857143,False
+http://www.wikidata.org/entity/Q27536498,The Lego Movie: 4D - A New Adventure,2016,80000000,472000000.0,472000000,comedy film|fantasy film|adventure film|family film,0,5.9,False
+http://www.wikidata.org/entity/Q27590871,Paddington 2,2017,50000000,227994792.0,227994792,comedy film|adventure film|family film,1,4.55989584,False
+http://www.wikidata.org/entity/Q27964337,Peter Rabbit,2018,50000000,351300000.0,351300000,comedy film|fantasy film|adventure film|live-action/animated film|family film,0,7.026,False
+http://www.wikidata.org/entity/Q1663240,Spun,2002,2000000,685608.0,685608,crime film|comedy drama,0,0.342804,False
+http://www.wikidata.org/entity/Q2700629,Epic,2013,100000000,268426634.0,268426634,drama film|fantasy film|action film|comedy film|adventure film|family film|teen film|thriller film|action comedy film,0,2.68426634,False
+http://www.wikidata.org/entity/Q15046091,Cinderella,2015,95000000,542351353.0,542351353,fantasy film|adventure film|cinematic fairy tale|romance film|melodrama|family film,0,5.708961610526316,False
+http://www.wikidata.org/entity/Q15270775,Hotel Transylvania 2,2015,80000000,474800000.0,474800000,fantasy film|comedy horror|vampire film|monster film|family film|zombie film|werewolf film,1,5.935,False
+http://www.wikidata.org/entity/Q15154975,Nightcrawler,2014,8500000,47398992.0,47398992,drama film|neo-noir|thriller film,0,5.576352,False
+http://www.wikidata.org/entity/Q15283831,The Attorney,2013,5000000,78547586.0,78547586,drama film,0,15.7095172,False
+http://www.wikidata.org/entity/Q15303700,When Marnie Was There,2014,10500000,34949567.0,34949567,drama film|mystery film,0,3.3285301904761906,False
+http://www.wikidata.org/entity/Q15624215,Lucy,2014,40000000,463400000.0,463400000,drama film|action film|science fiction film|biopunk|girls with guns,0,11.585,False
+http://www.wikidata.org/entity/Q27188178,Aladdin,2019,183000000,1050693953.0,1050693953,fantasy film|action film|adventure film|musical film|romance film|family film|speculative fiction film,0,5.741497010928962,False
+http://www.wikidata.org/entity/Q4120951,Muppets Most Wanted,2014,50000000,80383113.0,80383113,fantasy film|comedy film|heist film|science fiction film|musical film|mystery film,0,1.60766226,False
+http://www.wikidata.org/entity/Q27566067,The Commuter,2018,30000000,119942387.0,119942387,action film|mystery film|thriller film,0,3.9980795666666666,False
+http://www.wikidata.org/entity/Q27957869,The Meg,2018,130000000,530243742.0,530243742,action film|adventure film|horror film|science fiction film|kaiju|thriller film,0,4.078798015384615,False
+http://www.wikidata.org/entity/Q2608065,The Lego Movie,2014,60000000,469200000.0,469200000,fantasy film|action film|comedy film|adventure film|family film|teen film|dystopian film|crossover fiction,0,7.82,False
+http://www.wikidata.org/entity/Q15040917,22 Jump Street,2014,65000000,331333876.0,331333876,comedy film|action film|teen film|buddy cop film,1,5.097444246153846,False
+http://www.wikidata.org/entity/Q15055478,Paddington,2014,55000000,282377683.0,282377683,comedy film|teen film|family film,0,5.134139690909091,False
+http://www.wikidata.org/entity/Q15632949,The Grinch,2018,75000000,511300000.0,511300000,comedy film|Christmas film,0,6.817333333333333,False
+http://www.wikidata.org/entity/Q2609035,Digimon: The Movie,2000,5000000,16643191.0,16643191,action film,0,3.3286382,False
+http://www.wikidata.org/entity/Q15139203,Tusk,2014,3000000,1882074.0,1882074,horror film|comedy horror|flashback film,0,0.627358,False
+http://www.wikidata.org/entity/Q27964590,The Wall,2017,3000000,4477141.0,4477141,war film,0,1.4923803333333334,False
+http://www.wikidata.org/entity/Q691611,Serenity,2005,39000000,40445129.0,40445129,drama film|Western film|action film|adventure film|comedy film|science fiction film|speculative fiction film|post-apocalyptic film|dystopian film|space Western,1,1.0370545897435897,False
+http://www.wikidata.org/entity/Q15220567,Run All Night,2015,50000000,71661644.0,71661644,action film|crime film,0,1.43323288,False
+http://www.wikidata.org/entity/Q685785,9,2009,30000000,48428063.0,48428063,fantasy film|thriller|action film|adventure film|science fiction film|mystery film|post-apocalyptic film|dystopian film,0,1.6142687666666666,False
+http://www.wikidata.org/entity/Q699835,Arrietty,2010,23000000,149411550.0,149411550,fantasy film|children's film|coming-of-age film|supernatural film,0,6.496154347826087,False
+http://www.wikidata.org/entity/Q2557556,Made,2001,5000000,5480653.0,5480653,comedy drama|crime film,0,1.0961306,False
+http://www.wikidata.org/entity/Q711918,Arthur Christmas,2011,100000000,147421719.0,147421719,comedy film|comedy drama|children's film|family film|Christmas film,0,1.47421719,False
+http://www.wikidata.org/entity/Q936194,Home on the Range,2004,110000000,145358062.0,145358062,musical play|comedy film|Western film|musical film|family film|Western,0,1.3214369272727273,False
+http://www.wikidata.org/entity/Q28956599,First Reformed,2017,3500000,3862498.0,3862498,drama film,0,1.103570857142857,False
+http://www.wikidata.org/entity/Q28974564,Kursk,2018,40000000,6821775.0,6821775,drama film|disaster film|historical film,0,0.170544375,False
+http://www.wikidata.org/entity/Q29096095,"Roman J. Israel, Esq.",2017,22000000,13025860.0,13025860,drama film|crime film,0,0.5920845454545455,False
+http://www.wikidata.org/entity/Q15648198,Whiplash,2014,3300000,49396747.0,49396747,drama film|musical film,0,14.968711212121212,False
+http://www.wikidata.org/entity/Q15729025,Crimson Peak,2015,55000000,74679822.0,74679822,drama film|fantasy film|horror film|romance film|mystery film|thriller film|Gothic film|romantic horror film|supernatural film|historical film|ghost film|supernatural horror film|gothic horror film|historical drama film|dark fantasy television program,0,1.3578149454545454,False
+http://www.wikidata.org/entity/Q16251439,A Hologram for the King,2016,35000000,11846010.0,11846010,drama film|comedy film,0,0.3384574285714286,False
+http://www.wikidata.org/entity/Q16970789,American Sniper,2014,58800000,547426372.0,547426372,drama film|action film|war film|biographical film,0,9.30997231292517,False
+http://www.wikidata.org/entity/Q798737,Bad Lieutenant: Port of Call New Orleans,2009,25000000,10606422.0,10606422,drama film|crime film,0,0.42425688,False
+http://www.wikidata.org/entity/Q28840385,Hotel Transylvania 3: Summer Vacation,2018,65000000,528583774.0,528583774,fantasy film|comedy film|comedy horror|monster film|family film|vampire film|werewolf film,1,8.132058061538462,False
+http://www.wikidata.org/entity/Q29906232,Sonic the Hedgehog,2020,85000000,319715683.0,319715683,fantasy film|comedy film|action film|adventure film|science fiction film|family film,0,3.761360976470588,False
+http://www.wikidata.org/entity/Q29226331,Guardians of the Galaxy Vol. 3,2023,250000000,845555777.0,845555777,comedy film|action film|adventure film|crime film|space opera|science fiction film|speculative fiction film|superhero film,0,3.382223108,False
+http://www.wikidata.org/entity/Q15965953,Ice Age: Collision Course,2016,105000000,408600000.0,408600000,comedy film|adventure film|science fiction film|family film,1,3.8914285714285715,False
+http://www.wikidata.org/entity/Q820753,School of Rock,2003,35000000,131095990.0,131095990,comedy film|musical film,0,3.7455997142857145,False
+http://www.wikidata.org/entity/Q832190,Jay and Silent Bob Strike Back,2001,22000000,33788161.0,33788161,comedy film|stoner film|parody film|buddy film,1,1.5358255,False
+http://www.wikidata.org/entity/Q15973073,San Andreas,2015,110000000,474009154.0,474009154,action film|disaster film,0,4.309174127272727,False
+http://www.wikidata.org/entity/Q16781911,Taken 3,2015,48000000,326500000.0,326500000,action film|thriller film|vigilante film,1,6.802083333333333,False
+http://www.wikidata.org/entity/Q834165,Looney Tunes: Back in Action,2003,80000000,68514844.0,68514844,fantasy film|science fiction film|parody film|family film|spy film|live-action/animated film,0,0.85643555,False
+http://www.wikidata.org/entity/Q15713892,Pan,2015,150000000,128988320.0,128988320,fantasy film|adventure film|children's film|cinematic fairy tale|pirate film,0,0.8599221333333333,False
+http://www.wikidata.org/entity/Q922193,Winnie the Pooh,2011,30000000,49871429.0,49871429,fantasy film|comedy film|musical film,0,1.6623809666666667,False
+http://www.wikidata.org/entity/Q28860130,Den of Thieves,2018,30000000,80509622.0,80509622,action film|heist film|thriller film,0,2.6836540666666666,False
+http://www.wikidata.org/entity/Q28912376,The New Mutants,2020,80000000,49169594.0,49169594,action film|horror film|science fiction film,0,0.614619925,False
+http://www.wikidata.org/entity/Q29466808,F9,2021,200000000,726229501.0,726229501,action film,1,3.631147505,False
+http://www.wikidata.org/entity/Q816156,Below,2002,40000000,2622015.0,2622015,horror film|thriller film|ghost film,0,0.065550375,False
+http://www.wikidata.org/entity/Q820009,Final Destination 2,2003,26000000,90941129.0,90941129,horror film|teen film,1,3.497735730769231,False
+http://www.wikidata.org/entity/Q820811,Final Destination 3,2006,25000000,118890272.0,118890272,horror film|slasher film|teen film,1,4.75561088,False
+http://www.wikidata.org/entity/Q926789,Lars and the Real Girl,2007,12000000,11293663.0,11293663,drama film|comedy film,0,0.9411385833333333,False
+http://www.wikidata.org/entity/Q927949,Bronson,2008,230000,2260712.0,2260712,drama film|prison film|biographical film|crime film,0,9.829182608695652,False
+http://www.wikidata.org/entity/Q909802,The Punisher,2004,33000000,54700105.0,54700105,drama film|action film|crime film|vigilante film|superhero film|thriller film|drama fiction,0,1.6575789393939393,False
+http://www.wikidata.org/entity/Q916645,Vera Drake,2004,11000000,13267869.0,13267869,drama film,0,1.206169909090909,False
+http://www.wikidata.org/entity/Q909767,Nacho Libre,2006,35000000,99255460.0,99255460,comedy film|buddy film,0,2.835870285714286,False
+http://www.wikidata.org/entity/Q935105,The Royal Tenenbaums,2001,21000000,71444482.0,71444482,comedy film|comedy drama,0,3.4021181904761906,False
+http://www.wikidata.org/entity/Q919945,Safe,2012,30000000,41564670.0,41564670,action film|crime film,0,1.385489,False
+http://www.wikidata.org/entity/Q15982441,The Peanuts Movie,2015,99000000,246233113.0,246233113,adventure film|children's film,0,2.4872031616161614,False
+http://www.wikidata.org/entity/Q1753731,Hedwig and the Angry Inch,2001,6000000,3660081.0,3660081,drama film|musical film|romantic comedy film|LGBTQ-related film,0,0.6100135,False
+http://www.wikidata.org/entity/Q1743785,Jimmy Neutron: Boy Genius,2001,30000000,102992536.0,102992536,comedy film|science fiction film|family film,0,3.4330845333333335,False
+http://www.wikidata.org/entity/Q820819,The Sky Crawlers,2008,3000000,5845516.0,5845516,science fiction film|science fiction anime and manga,0,1.9485053333333333,False
+http://www.wikidata.org/entity/Q28123467,Suspiria,2018,20000000,7942093.0,7942093,splatter film|thriller film,0,0.39710465,False
+http://www.wikidata.org/entity/Q29514859,The Vanishing,2018,5000000,1202522.0,1202522,psychological thriller,0,0.2405044,False
+http://www.wikidata.org/entity/Q917278,Tokyo Godfathers,2003,2400000,847106.0,847106,adventure anime and manga|comedy drama anime and manga|Christmas film|animated film with LGBT character(s)|LGBTQ-related film,0,0.35296083333333333,False
+http://www.wikidata.org/entity/Q31197795,What We Left Behind,2019,647891,434437.0,434437,documentary film,0,0.6705402606302603,False
+http://www.wikidata.org/entity/Q30203425,The Post,2017,50000000,193764664.0,193764664,drama film|political thriller|biographical film|thriller film|historical film,0,3.87529328,False
+http://www.wikidata.org/entity/Q30939513,Glass,2019,20000000,244100000.0,244100000,drama film|action film|horror film|science fiction film|mystery film|thriller film|superhero film|science fiction action film|psychological drama film|psychological thriller film|science fiction horror film|suspense film,1,12.205,False
+http://www.wikidata.org/entity/Q33105130,Underwater,2020,65000000,40882928.0,40882928,drama film|horror film|adventure film|action thriller,0,0.6289681230769231,False
+http://www.wikidata.org/entity/Q37447062,Skyscraper,2018,125000000,304868961.0,304868961,drama film|action film|action thriller,0,2.438951688,False
+http://www.wikidata.org/entity/Q42759035,Joker,2019,55000000,1074458282.0,1074458282,drama film|crime film|thriller film|psychological thriller film,0,19.535605127272728,False
+http://www.wikidata.org/entity/Q4204793,Hard to Be a God,2013,7000000,1400000.0,1299035,drama film|science fiction film|dystopian film,0,0.18557642857142856,False
+http://www.wikidata.org/entity/Q17893055,Magic Mike XXL,2015,14800000,117813057.0,117813057,drama film|comedy film|comedy drama|sexploitation film,1,7.960341689189189,False
+http://www.wikidata.org/entity/Q2909183,Before Midnight,2013,3000000,23245195.0,23245195,drama film|romance film,0,7.748398333333333,False
+http://www.wikidata.org/entity/Q2937646,Captain Phillips,2013,55000000,218791811.0,218791811,drama film|action film|biographical film|pirate film|thriller film|survival film,0,3.9780329272727273,False
+http://www.wikidata.org/entity/Q17183895,The Walk,2015,35000000,61181942.0,61181942,drama film|action film|biographical film,0,1.7480554857142858,False
+http://www.wikidata.org/entity/Q17344458,Mr. Holmes,2015,10000000,29355203.0,29355203,drama film|mystery film|crime film,0,2.9355203,False
+http://www.wikidata.org/entity/Q46392313,Teen Titans Go! To the Movies,2018,10000000,52090236.0,52090236,comedy film|action film|musical film|teen film|family film|speculative fiction film,0,5.2090236,False
+http://www.wikidata.org/entity/Q17036671,What We Do in the Shadows,2014,1600000,7253160.0,7253160,comedy film|horror film|comedy horror|mockumentary|vampire film,0,4.533225,False
+http://www.wikidata.org/entity/Q17125101,Song of the Sea,2014,7500000,9371908.0,9371908,fantasy film|children's film|family film,0,1.2495877333333334,False
+http://www.wikidata.org/entity/Q2855777,Non-Stop,2014,50000000,222809600.0,222809600,action film|disaster film|mystery film|thriller film|detective film,0,4.456192,False
+http://www.wikidata.org/entity/Q39070473,A Quiet Place,2018,17000000,340952971.0,340952971,horror film|science fiction film|post-apocalyptic film|thriller film|apocalyptic film,0,20.056057117647057,False
+http://www.wikidata.org/entity/Q42726338,It Chapter Two,2019,180000000,473122525.0,473122525,horror film|slasher film|LGBTQ-related film|supernatural horror film,1,2.6284584722222224,False
+http://www.wikidata.org/entity/Q17361809,The Legend of Tarzan,2016,180000000,356700000.0,356700000,action film|adventure film,0,1.9816666666666667,False
+http://www.wikidata.org/entity/Q17476655,Dragon Ball Z: Resurrection 'F',2015,5000000,61768190.0,61768190,action film|martial arts film,1,12.353638,False
+http://www.wikidata.org/entity/Q17548046,Mission: Impossible – Rogue Nation,2015,150000000,682716636.0,682716636,action film|thriller film,1,4.55144424,False
+http://www.wikidata.org/entity/Q30590974,Operation Red Sea,2018,70000000,579220560.0,579220560,adventure film|war film|action thriller,0,8.274579428571428,False
+http://www.wikidata.org/entity/Q17182905,Pixels,2015,110000000,244900000.0,244900000,science fiction film|parody film|live action|comic book|action comedy film,0,2.2263636363636365,False
+http://www.wikidata.org/entity/Q841274,The Woman in Black,2012,15000000,128955898.0,128955898,drama film|horror film|psychological horror fiction|thriller film|ghost film,0,8.597059866666667,False
+http://www.wikidata.org/entity/Q843612,Bridget Jones: The Edge of Reason,2004,40000000,265126918.0,265126918,drama film|romantic comedy|LGBTQ-related film,1,6.62817295,False
+http://www.wikidata.org/entity/Q54437950,Maleficent: Mistress of Evil,2019,185000000,293512000.0,293512000,drama film|fantasy film|action film|adventure film|family film|melodrama|cinematic fairy tale,1,1.5865513513513514,False
+http://www.wikidata.org/entity/Q54812267,The Mule,2018,50000000,174804407.0,174804407,drama film|biographical film|crime film,0,3.49608814,False
+http://www.wikidata.org/entity/Q54862508,Jojo Rabbit,2019,14000000,90335025.0,90335025,drama film|comedy film|war film|comedy drama,0,6.4525017857142855,False
+http://www.wikidata.org/entity/Q54868300,The Last Black Man in San Francisco,2019,3000000,4637830.0,4637830,drama film,0,1.5459433333333332,False
+http://www.wikidata.org/entity/Q840353,The Tale of Despereaux,2008,60000000,86957280.0,86957280,fantasy film|adventure film|family film|children's film,0,1.449288,False
+http://www.wikidata.org/entity/Q936302,Scooby-Doo,2002,84000000,275650703.0,275650703,fantasy film|adventure film|comedy horror|mystery film|live-action/animated film|ghost film,0,3.281555988095238,False
+http://www.wikidata.org/entity/Q949879,Elf,2003,33000000,225097437.0,225097437,fantasy film|comedy film|family film|Christmas film,0,6.821134454545454,False
+http://www.wikidata.org/entity/Q951703,Secondhand Lions,2003,30000000,48260279.0,48260279,drama film|comedy film|family film|coming-of-age film,0,1.6086759666666666,False
+http://www.wikidata.org/entity/Q961235,Brother,2000,10000000,15250594.0,15250594,drama film|action film|crime film,0,1.5250594,False
+http://www.wikidata.org/entity/Q18125913,In This Corner of the World,2016,2200000,22500000.0,22500000,drama film|war film|historical film,0,10.227272727272727,False
+http://www.wikidata.org/entity/Q18167809,The Prophet,2014,12000000,1261412.0,1261412,drama film,0,0.10511766666666666,False
+http://www.wikidata.org/entity/Q18199330,Fantastic Beasts and Where to Find Them,2016,180000000,814044001.0,814044001,drama film|fantasy film|adventure film|children's film,1,4.522466672222222,False
+http://www.wikidata.org/entity/Q18199331,Fantastic Beasts: The Crimes of Grindelwald,2018,200000000,654855901.0,654855901,drama film|fantasy film|adventure film,1,3.274279505,False
+http://www.wikidata.org/entity/Q18199332,Fantastic Beasts: The Secrets of Dumbledore,2022,200000000,405161334.0,405161334,drama film|fantasy film|adventure film|family film,1,2.02580667,False
+http://www.wikidata.org/entity/Q18392433,Green Room,2015,5000000,3807503.0,3807503,drama film|horror film|thriller film,0,0.7615006,False
+http://www.wikidata.org/entity/Q47492499,Detective Pikachu,2019,150000000,449762638.0,449762638,comedy film|fantasy film|action film|adventure film|science fiction film|crime film|teen film|family film|mystery film|urban fantasy|action comedy film|detective film|live-action/animated film,0,2.9984175866666667,False
+http://www.wikidata.org/entity/Q48758615,Asterix & Obelix: The Middle Kingdom,2023,72000000,46497678.0,46497678,comedy film|adventure film|family film,1,0.6458010833333333,False
+http://www.wikidata.org/entity/Q18703062,The Angry Birds Movie,2016,73000000,352333929.0,352333929,fantasy film|comedy film|action film|family film,0,4.826492178082192,False
+http://www.wikidata.org/entity/Q18722273,The Angry Birds Movie 2,2019,65000000,142544264.0,142544264,comedy film,1,2.192988676923077,False
+http://www.wikidata.org/entity/Q48781975,Dragon Ball Super: Broly,2018,8500000,115757940.0,115757940,action film|anime film,1,13.618581176470588,False
+http://www.wikidata.org/entity/Q52951815,John Wick: Chapter 3 – Parabellum,2019,75000000,327281779.0,327281779,action film|thriller film|neo-noir|vigilante film,1,4.363757053333333,False
+http://www.wikidata.org/entity/Q54860489,Black Panther: Wakanda Forever,2022,250000000,859208836.0,859208836,action film|superhero film,0,3.436835344,False
+http://www.wikidata.org/entity/Q18342910,Geostorm,2017,120000000,221600000.0,221600000,action film|science fiction film|disaster film|survival film|apocalyptic film|environmental film,0,1.8466666666666667,False
+http://www.wikidata.org/entity/Q18602670,Spectre,2015,245000000,880674609.0,880674609,action film|adventure film|spy film|thriller film,1,3.5945902408163266,False
+http://www.wikidata.org/entity/Q54825652,The Addams Family,2019,40000000,84000000.0,84000000,comedy horror|family film,0,2.1,False
+http://www.wikidata.org/entity/Q18534407,The Pyramid,2014,6500000,16861137.0,16861137,adventure film|horror film|found footage film,0,2.594021076923077,False
+http://www.wikidata.org/entity/Q48671199,Marriage Story,2019,18000000,232737.0,232737,comedy drama|romance film,0,0.012929833333333333,False
+http://www.wikidata.org/entity/Q18407657,Captain America: Civil War,2016,250000000,1153296293.0,1153296293,superhero film,0,4.613185172,False
+http://www.wikidata.org/entity/Q18883455,The Accountant,2016,44000000,155160045.0,155160045,drama film|action film|crime film|thriller film|mystery film,0,3.526364659090909,False
+http://www.wikidata.org/entity/Q51954909,Arctic,2018,2000000,4165776.0,4165776,survival film,0,2.082888,False
+http://www.wikidata.org/entity/Q55081822,Ford v Ferrari,2019,97600000,172535062.0,172535062,drama film|sport film|action film|biographical film,0,1.7677772745901639,False
+http://www.wikidata.org/entity/Q19365645,Agnus Dei,2016,6400000,7400301.0,7400301,drama film,0,1.15629703125,False
+http://www.wikidata.org/entity/Q19587336,The Great Wall,2016,150000000,334933831.0,334933831,drama film|fantasy film|action film|adventure film|science fiction film,0,2.2328922066666665,False
+http://www.wikidata.org/entity/Q977750,Hidalgo,2004,100000000,108040622.0,108040622,drama film|action film|war film|biographical film,0,1.08040622,False
+http://www.wikidata.org/entity/Q1041689,All or Nothing,2002,9000000,2847049.0,2847049,drama film|comedy film|romance film,0,0.3163387777777778,False
+http://www.wikidata.org/entity/Q19867575,Central Intelligence,2016,50000000,217000000.0,217000000,comedy film|action film|buddy film,0,4.34,False
+http://www.wikidata.org/entity/Q18786471,Kubo and the Two Strings,2016,60000000,76249438.0,76249438,fantasy film|action film|adventure film|family film,0,1.2708239666666667,False
+http://www.wikidata.org/entity/Q18816889,Assassin's Creed,2016,125000000,240942515.0,240942515,fantasy film|action film|adventure film|science fiction film,0,1.92754012,False
+http://www.wikidata.org/entity/Q19347291,Deadpool,2016,58000000,782836791.0,782836791,action film|erotic film|superhero film|black comedy film,1,13.497186051724137,False
+http://www.wikidata.org/entity/Q19648591,The Divergent Series: Allegiant,2016,142000000,179246868.0,179246868,action film|adventure film|science fiction film|romance film|post-apocalyptic film|dystopian film,0,1.2623018873239438,False
+http://www.wikidata.org/entity/Q19057481,The Witch,2015,1000000,40423945.0,40423945,horror film|mystery film,0,40.423945,False
+http://www.wikidata.org/entity/Q1050528,Immortals,2011,75000000,226904017.0,226904017,drama film|fantasy film|action film|adventure film|sword-and-sandal film,0,3.025386893333333,False
+http://www.wikidata.org/entity/Q1059733,Like Someone in Love,2012,4800000,562878.0,562878,drama film,0,0.11726625,False
+http://www.wikidata.org/entity/Q1058469,Ghost in the Shell 2: Innocence,2004,20000000,9789651.0,9789651,cyberpunk|science fiction film,1,0.48948255,False
+http://www.wikidata.org/entity/Q20382729,Arrival,2016,50000000,203388186.0,203388186,drama film|science fiction film|mystery film|thriller film,0,4.06776372,False
+http://www.wikidata.org/entity/Q20762698,Sing,2016,75000000,634151679.0,634151679,drama film|comedy film|musical film|family film,0,8.45535572,False
+http://www.wikidata.org/entity/Q20899737,Shin Godzilla,2016,15000000,78053145.0,78053145,drama film|action film|horror film|adventure film|science fiction film|kaiju,0,5.203543,False
+http://www.wikidata.org/entity/Q1057015,Taken 2,2012,45000000,376100000.0,376100000,action film|vigilante film|crime thriller film,1,8.357777777777779,False
+http://www.wikidata.org/entity/Q20001462,Popstar: Never Stop Never Stopping,2016,20000000,9680029.0,9680029,comedy film,0,0.48400145,False
+http://www.wikidata.org/entity/Q20002304,Nine Lives,2016,30000000,57814445.0,57814445,comedy film,0,1.9271481666666668,False
+http://www.wikidata.org/entity/Q20641909,April and the Twisted World,2015,10400000,495879.0,495879,comedy film|steampunk|adventure film|alternate history,0,0.04768067307692308,False
+http://www.wikidata.org/entity/Q20649227,Free Fire,2016,7000000,3719383.0,3719383,comedy film|action film,0,0.5313404285714286,False
+http://www.wikidata.org/entity/Q20751338,Rock Dog,2016,60000000,24148488.0,24148488,comedy film|adventure film|musical film|family film,0,0.4024748,False
+http://www.wikidata.org/entity/Q19961444,Kung Fu Yoga,2017,65000000,254212245.0,254212245,action film|adventure film|action comedy film,0,3.9109576153846155,False
+http://www.wikidata.org/entity/Q20948236,Train to Busan,2016,8500000,92764199.0,92764199,action film|horror film|thriller film|zombie film|apocalyptic film,1,10.913435176470589,False
+http://www.wikidata.org/entity/Q21010856,Hacksaw Ridge,2016,45000000,180563636.0,180563636,drama film|war film|biographical film,0,4.012525244444444,False
+http://www.wikidata.org/entity/Q21511509,Annabelle: Creation,2017,15000000,306515884.0,306515884,drama film|horror film|mystery film|thriller film,1,20.434392266666666,False
+http://www.wikidata.org/entity/Q21527562,Colossal,2016,15000000,4531320.0,4531320,drama film|thriller film|speculative fiction film|science fiction action film,0,0.302088,False
+http://www.wikidata.org/entity/Q21079862,Cars 3,2017,175000000,383930656.0,383930656,fantasy film|comedy film|adventure film|family film|children's film,1,2.193889462857143,False
+http://www.wikidata.org/entity/Q21203766,Kong: Skull Island,2017,300000000,566652812.0,566652812,fantasy film|action film,1,1.8888427066666666,False
+http://www.wikidata.org/entity/Q20982361,Hardcore Henry,2015,2000000,16810562.0,16810562,cyberpunk|action film|science fiction film|dystopian film,0,8.405281,False
+http://www.wikidata.org/entity/Q21451640,John Wick: Chapter 2,2017,40000000,171547802.0,171547802,action film|crime film|splatter film|neo-noir|thriller film|vigilante film,1,4.28869505,False
+http://www.wikidata.org/entity/Q22350752,Good Time,2017,2000000,3283369.0,3283369,drama film|crime film,0,1.6416845,False
+http://www.wikidata.org/entity/Q22662385,Fifty Shades Darker,2017,55000000,381545846.0,381545846,drama film|erotic film|romance film,1,6.9371972,False
+http://www.wikidata.org/entity/Q23685899,See You Up There,2017,23000000,16095825.0,16095825,drama film,0,0.6998184782608695,False
+http://www.wikidata.org/entity/Q23817035,Paterson,2016,5000000,10727536.0,10727536,drama film|comedy film|comedy drama,0,2.1455072,False
+http://www.wikidata.org/entity/Q22998395,Aquaman,2018,160000000,1148528393.0,1148528393,fantasy film|action film|adventure film|science fiction film|superhero film,1,7.17830245625,False
+http://www.wikidata.org/entity/Q23068002,Maze Runner: The Death Cure,2018,62000000,288261741.0,288175335,fantasy film|action film|mystery film|post-apocalyptic film|dystopian film,1,4.647989274193549,False
+http://www.wikidata.org/entity/Q23759268,The Mummy,2017,125000000,409231607.0,409231607,fantasy film|action film|horror film|adventure film,0,3.273852856,False
+http://www.wikidata.org/entity/Q22957393,Ant-Man and the Wasp,2018,162000000,622674139.0,622674139,comedy film|action film|adventure film|science fiction film|superhero film,0,3.843667524691358,False
+http://www.wikidata.org/entity/Q23647031,Batman: The Killing Joke,2016,3500000,4462034.0,4462034,thriller|action film|crime film|mystery film|superhero film|psychological drama,0,1.2748668571428572,False
+http://www.wikidata.org/entity/Q23781155,Avengers: Endgame,2019,356000000,2797501328.0,2797501328,action film|adventure film|superhero film,0,7.858149797752809,False
+http://www.wikidata.org/entity/Q23894626,Black Widow,2021,200000000,379751655.0,379751655,action film|adventure film|science fiction film|superhero film|thriller film,0,1.898758275,False
+http://www.wikidata.org/entity/Q22075020,xXx Return of Xander Cage,2017,85000000,346118277.0,346118277,action film|techno-thriller|spy film|thriller film,1,4.071979729411765,False
+http://www.wikidata.org/entity/Q23016644,Baby Driver,2017,34000000,226945087.0,226945087,action film|adventure film|crime comedy film|action comedy film,0,6.6748555,False
+http://www.wikidata.org/entity/Q22972803,The Wailing,2016,8000000,51539562.0,51539562,horror film|mystery film|thriller film,0,6.44244525,False
