@@ -1,0 +1,17 @@
+genre,films,median_budget_usd,median_return
+teen film,33,50000000.0,4.7
+romance film,33,35000000.0,4.21
+mystery film,52,39500000.0,3.79
+thriller film,116,48000000.0,3.56
+horror film,73,25000000.0,3.5
+musical film,35,50000000.0,3.43
+family film,67,80000000.0,3.31
+comedy drama,32,25000000.0,3.14
+comedy film,144,50000000.0,3.09
+action film,217,75000000.0,3.02
+superhero film,36,127500000.0,2.96
+crime film,53,33000000.0,2.94
+adventure film,128,103650000.0,2.89
+fantasy film,123,84000000.0,2.68
+drama film,218,29500000.0,2.65
+science fiction film,103,85000000.0,2.46
