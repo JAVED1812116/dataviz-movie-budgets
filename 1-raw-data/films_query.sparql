@@ -1,0 +1,23 @@
+# Films 2000-2025 with budget and box office in US dollars (source: Wikidata, CC0)
+# Run at https://query.wikidata.org and download the result as CSV
+SELECT ?film ?title
+  (MIN(YEAR(?date)) AS ?year)
+  (MAX(?b) AS ?budget_usd)
+  (MAX(?g) AS ?box_office_any_usd)
+  (MAX(IF(COALESCE(?place = wd:Q13780930, false), ?g, 0)) AS ?box_office_worldwide_usd)
+  (GROUP_CONCAT(DISTINCT ?genre; separator="|") AS ?genres)
+  (IF(COUNT(?previous) > 0, 1, 0) AS ?follows_another_film)
+WHERE {
+  ?film p:P2130/psv:P2130 [ wikibase:quantityAmount ?b ; wikibase:quantityUnit wd:Q4917 ] .
+  ?film p:P2142 ?boxStatement .
+  ?boxStatement psv:P2142 [ wikibase:quantityAmount ?g ; wikibase:quantityUnit wd:Q4917 ] .
+  OPTIONAL { ?boxStatement pq:P3005 ?place . }
+  ?film wdt:P31/wdt:P279* wd:Q11424 ;
+        wdt:P577 ?date ;
+        rdfs:label ?title .
+  FILTER(LANG(?title) = "en")
+  OPTIONAL { ?film wdt:P136 ?gen . ?gen rdfs:label ?genre . FILTER(LANG(?genre) = "en") }
+  OPTIONAL { ?film wdt:P155 ?previous . }
+}
+GROUP BY ?film ?title
+HAVING (MIN(YEAR(?date)) >= 2000 && MIN(YEAR(?date)) <= 2025)
