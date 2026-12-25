@@ -13,3 +13,14 @@ Wikidata (https://www.wikidata.org), CC0 1.0. Retrieved with 1-raw-data/films_qu
 - Only films with budget and box office in US dollars.
 - Coverage is not complete: films with missing values are not included.
 - "Sequel" is approximated by "follows another film".
+
+## Tools
+Python (pandas) for cleaning and analysis. matplotlib (Q1, Q3) and Plotly (Q2, Q4) for charts.
+
+## Method choices
+- Median instead of mean, because of extreme returns.
+- Genres with at least 30 films; a film can count in several.
+- Values are not adjusted for inflation.
+
+## Data acquisition
+Downloaded as CSV from the Wikidata Query Service with 1-raw-data/films_query.sparql, drafted with AI (Claude). The raw file is unchanged.
