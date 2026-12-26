@@ -35,3 +35,14 @@ plt.xlabel("Release year")
 plt.ylabel("Median box office / budget")
 plt.legend()
 save("q3_line", "Median returns were mostly higher in the 2010s than the 2000s")
+
+# Q3: median budget by year
+plt.figure(figsize=(10, 6))
+plt.plot(q3.year, q3.median_budget_usd / 1e6, marker="o")
+plt.scatter(few.year, few.median_budget_usd / 1e6, color="white",
+            edgecolor="C0", zorder=3, label="Fewer than 15 films")
+plt.ylim(0)
+plt.xlabel("Release year")
+plt.ylabel("Median budget (million USD, not inflation-adjusted)")
+plt.legend()
+save("q3_budget", "Median budgets were mostly higher in the 2010s than the 2000s")
