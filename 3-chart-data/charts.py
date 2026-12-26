@@ -13,7 +13,7 @@ def save(name, title):
 # Q1: budget vs return
 q1 = pd.read_csv("3-chart-data/q1.csv")
 plt.figure(figsize=(10, 6))
-plt.scatter(q1.budget_usd, q1.return_ratio, s=15, alpha=0.5)
+plt.scatter(q1.budget_usd, q1.return_ratio, s=12)
 plt.xscale("log")
 plt.yscale("log")
 plt.xticks([1e6, 1e7, 1e8], ["$1M", "$10M", "$100M"])
