@@ -36,13 +36,21 @@ plt.ylabel("Median box office / budget")
 plt.legend()
 save("q3_line", "Median returns were mostly higher in the 2010s than the 2000s")
 
-# Q3: median budget by year
+# Q3: median budget by year, adjusted for inflation
+m = pd.read_csv("2-transformations/films_merged.csv").dropna(subset=["cpi"])
+adj = m.groupby("year").agg(films=("film", "count"),
+                            budget=("budget_adjusted_usd", "median")).reset_index()
+adj.to_csv("3-chart-data/q3_adjusted.csv", index=False)
+small = adj[adj.films < 15]
+
+note = ("Sources: Wikidata (CC0 1.0); World Bank CPI (CC BY 4.0), own calculation. "
+        "Tool: matplotlib.")
 plt.figure(figsize=(10, 6))
-plt.plot(q3.year, q3.median_budget_usd / 1e6, marker="o")
-plt.scatter(few.year, few.median_budget_usd / 1e6, color="white",
-            edgecolor="C0", zorder=3, label="Fewer than 15 films")
+plt.plot(adj.year, adj.budget / 1e6, marker="o")
+plt.scatter(small.year, small.budget / 1e6, color="white", edgecolor="C0",
+            zorder=3, label="Fewer than 15 films")
 plt.ylim(0)
 plt.xlabel("Release year")
-plt.ylabel("Median budget (million USD, not inflation-adjusted)")
+plt.ylabel("Median budget (million 2024 USD)")
 plt.legend()
-save("q3_budget", "Median budgets were mostly higher in the 2010s than the 2000s")
+save("q3_budget", "Adjusted for inflation, median budgets show no steady trend")
